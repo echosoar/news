@@ -8,6 +8,7 @@ const DATE_FILE_RE = /^\d{4}-\d{2}-\d{2}\.json$/;
 const PAGE_SIZE = 200;
 const SIZE_LIMIT = 5;
 const STATS_DAY_COUNT = 100;
+const STATS_INTERVAL_DAYS = 2;
 
 fs.mkdirSync(TAGS_DIR, { recursive: true });
 fs.mkdirSync(GROUPS_DIR, { recursive: true });
@@ -108,22 +109,29 @@ function stableSortValue(value) {
 function buildDailyStats(entries) {
   const endDate = new Date(`${generatedAt.slice(0, 10)}T00:00:00Z`);
   const startDate = new Date(endDate);
-  startDate.setUTCDate(startDate.getUTCDate() - STATS_DAY_COUNT + 1);
-  const counts = new Map();
+  startDate.setUTCDate(
+    startDate.getUTCDate() - STATS_DAY_COUNT * STATS_INTERVAL_DAYS + 1,
+  );
+  const counts = new Array(STATS_DAY_COUNT).fill(0);
 
   for (const entry of entries) {
     const dateString = String(entry._sort_date ?? "");
     const date = new Date(`${dateString}T00:00:00Z`);
     if (Number.isNaN(date.getTime()) || date < startDate || date > endDate) continue;
-    counts.set(dateString, (counts.get(dateString) || 0) + 1);
+
+    const dayOffset = Math.floor((date.getTime() - startDate.getTime()) / 86400000);
+    const intervalIndex = Math.floor(dayOffset / STATS_INTERVAL_DAYS);
+    counts[intervalIndex] += 1;
   }
 
   const stats = [];
   const currentDate = new Date(startDate);
-  for (let offset = 0; offset < STATS_DAY_COUNT; offset += 1) {
-    const date = currentDate.toISOString().slice(0, 10);
-    stats.push({ date, count: counts.get(date) || 0 });
-    currentDate.setUTCDate(currentDate.getUTCDate() + 1);
+  for (let index = 0; index < STATS_DAY_COUNT; index += 1) {
+    stats.push({
+      date: currentDate.toISOString().slice(0, 10),
+      count: counts[index],
+    });
+    currentDate.setUTCDate(currentDate.getUTCDate() + STATS_INTERVAL_DAYS);
   }
   return stats;
 }
@@ -239,11 +247,18 @@ function writePaginatedFiles(directory, name, kind, entries) {
 }
 
 const tagItems = [];
+const allTagItems = [];
 for (const [tag, entries] of tagEntries) {
-  if (entries.length < SIZE_LIMIT) continue;
+  if (entries.length < SIZE_LIMIT) {
+    allTagItems.push({ tag, count: entries.length });
+    continue;
+  }
 
   const file = writePaginatedFiles("tags", tag, "tag", entries);
-  tagItems.push({ tag, count: entries.length, file });
+  const item = { tag, count: entries.length, file };
+
+  allTagItems.push(item);
+  tagItems.push(item);
 }
 
 for (const [group, entries] of groupEntries) {
@@ -258,9 +273,18 @@ for (const indexDir of [TAGS_DIR, GROUPS_DIR]) {
   }
 }
 
-tagItems.sort((left, right) => right.count - left.count || left.tag.localeCompare(right.tag));
+const sortTagItems = (left, right) =>
+  right.count - left.count || left.tag.localeCompare(right.tag);
+
+tagItems.sort(sortTagItems);
+allTagItems.sort(sortTagItems);
 fs.writeFileSync(
   path.join(ROOT, "tags.json"),
   `${JSON.stringify({ generated_at: generatedAt, tags: tagItems }, null, 2)}\n`,
+  "utf8",
+);
+fs.writeFileSync(
+  path.join(ROOT, "tags-all.json"),
+  `${JSON.stringify({ generated_at: generatedAt, tags: allTagItems }, null, 2)}\n`,
   "utf8",
 );

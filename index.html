@@ -1068,6 +1068,8 @@
     function renderDailyChart(dayEl, stats) {
       if (!dayEl || !Array.isArray(stats)) return;
 
+      const intervalDays = 2;
+      const barCount = 100;
       const countByDate = new Map();
       stats.forEach(item => {
         const date = String(item?.date || "");
@@ -1077,12 +1079,15 @@
         }
       });
 
-      const today = new Date();
-      today.setHours(12, 0, 0, 0);
+      const validDates = [...countByDate.keys()].sort();
+      const endDate = validDates.at(-1);
+      if (!endDate) return;
+
+      const end = new Date(`${endDate}T12:00:00`);
       const values = [];
-      for (let offset = 99; offset >= 0; offset -= 1) {
-        const date = new Date(today);
-        date.setDate(date.getDate() - offset);
+      for (let offset = barCount - 1; offset >= 0; offset -= 1) {
+        const date = new Date(end);
+        date.setDate(date.getDate() - offset * intervalDays);
         values.push(countByDate.get(formatDate(date)) || 0);
       }
 
@@ -1093,8 +1098,10 @@
       svg.setAttribute("viewBox", "0 0 1000 100");
       svg.setAttribute("preserveAspectRatio", "none");
       svg.setAttribute("role", "img");
-      svg.setAttribute("aria-label", "最近100天的新闻数量趋势");
+      svg.setAttribute("aria-label", `最近${barCount * intervalDays}天的新闻数量趋势，每${intervalDays}天一个数据点`);
 
+      const slotWidth = 1000 / barCount;
+      const barWidth = slotWidth * 0.6;
       values.forEach((count, index) => {
         const bar = document.createElementNS(svgNamespace, "rect");
         let height = maxValue > 0 ? count / maxValue * 100 : 0;
@@ -1102,9 +1109,9 @@
           height = 1;
         }
         bar.classList.add("daily-chart-bar");
-        bar.setAttribute("x", String(index * 10 + 2));
+        bar.setAttribute("x", String(index * slotWidth + (slotWidth - barWidth) / 2));
         bar.setAttribute("y", String(100 - height));
-        bar.setAttribute("width", "6");
+        bar.setAttribute("width", String(barWidth));
         bar.setAttribute("height", String(height));
         svg.appendChild(bar);
       });
