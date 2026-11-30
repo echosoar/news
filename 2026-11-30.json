@@ -1,7 +1,786 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-29T22:14:30Z",
+  "generated_at": "2026-11-30T07:01:53Z",
   "summary": [
-    
+    {
+      "title": "神舟二十三号3名航天员平安抵京",
+      "tags": [
+        "神舟二十三号",
+        "航天员",
+        "载人航天",
+        "黎家盈",
+        "联合飞行"
+      ],
+      "links": [
+        {
+          "link": "http://www.chinanews.com//shipin/2026/11-30/news1076367.shtml",
+          "title": "神舟二十三号飞船返回舱成功着陆 航天员顺利出舱：神舟二十三号载人飞船返回任务圆满成功",
+          "origin": "中新网",
+          "time": 1796005980
+        },
+        {
+          "link": "https://huacheng.gz-cmc.com/pages/2026/11/30/1c677848e7a74d4ca11a2ce4308fd792.html",
+          "title": "航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱，神舟二十三号返回任务取得圆满成功",
+          "origin": "花城",
+          "time": 1795990740
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739791.shtml",
+          "title": "航天员张志远、黎家盈、齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功",
+          "origin": "中新网",
+          "time": 1795988700
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1795993930129411.html",
+          "title": "神舟二十三号载人飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+          "origin": "新京报",
+          "time": 1795994046
+        },
+        {
+          "link": "http://www.chinanews.com//shipin/cns-d/2026/11-30/news1076378.shtml",
+          "title": "张志远快回家，你妈妈准备了你爱吃的饺子，航天员父母观看神舟着陆",
+          "origin": "中新网",
+          "time": 1796008860
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739808.shtml",
+          "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+          "origin": "中新网",
+          "time": 1795994760
+        },
+        {
+          "link": "http://www.chinanews.com//tp/hd2011/2026/11-30/1211977.shtml",
+          "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+          "origin": "中新网",
+          "time": 1795996380
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1795995084129424.html",
+          "title": "神舟二十三号载人飞船返回舱成功着陆，3名航天员顺利出舱",
+          "origin": "新京报",
+          "time": 1795995549
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739801.shtml",
+          "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
+          "origin": "中新网",
+          "time": 1795990920
+        },
+        {
+          "link": "http://www.chinanews.com//sh/shipin/2026/11-30/news1076382.shtml",
+          "title": "返回舱成功着陆 神舟二十三号载人飞行任务取得圆满成功",
+          "origin": "中新网",
+          "time": 1796008080
+        },
+        {
+          "link": "https://news.cctv.com/2026/11/30/ARTIFMbdmDuyCB4SFf1jRa7U261130.shtml",
+          "title": "返回舱成功着陆 神舟二十三号载人飞行任务取得圆满成功",
+          "origin": "CCTV",
+          "time": 1795989133
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1795994058129412.html",
+          "title": "航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱",
+          "origin": "新京报",
+          "time": 1795994179
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739800.shtml",
+          "title": "航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱",
+          "origin": "中新网",
+          "time": 1795990680
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10740001.shtml",
+          "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
+          "origin": "中新网",
+          "time": 1796013600
+        },
+        {
+          "link": "https://huacheng.gz-cmc.com/pages/2026/11/30/c0349b1ccf1a4f3faf28b45c7ab8ecdd.html",
+          "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
+          "origin": "花城",
+          "time": 1796013120
+        },
+        {
+          "link": "http://www.chinanews.com//dwq/2026/11-30/10739952.shtml",
+          "title": "李家超祝贺神舟二十三号载人飞行任务取得圆满成功",
+          "origin": "中新网",
+          "time": 1796008140
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1169/1169464.htm",
+          "title": "神23返回舱成功着陆，首次中外航天员联合飞行完成",
+          "origin": "快科技",
+          "time": 1795990500
+        },
+        {
+          "link": "https://www.news.cn/tech/20261130/d7d9e108f45e40bd991966a44a2e361e/c.html",
+          "title": "神二十三返回舱着陆 首次中外航天员联合飞行完成",
+          "origin": "新华网",
+          "time": 1795968000
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4UETnkJmNSI",
+          "title": "震撼瞬间，神舟二十三号返回舱仿佛流星划过天际",
+          "origin": "环球网",
+          "time": 1795993697
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1169/1169465.htm",
+          "title": "平安归来，神舟二十三号3名航天员全部安全出舱",
+          "origin": "快科技",
+          "time": 1795991400
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739789.shtml",
+          "title": "神舟二十三号载人飞船返回舱在东风着陆场着陆",
+          "origin": "中新网",
+          "time": 1795987380
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739794.shtml",
+          "title": "神舟二十三号返回任务指令长张志远已经出舱",
+          "origin": "中新网",
+          "time": 1795989720
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739786.shtml",
+          "title": "神舟二十三号载人飞船轨道舱与返回舱分离",
+          "origin": "中新网",
+          "time": 1795984380
+        },
+        {
+          "link": "https://news.cctv.com/2026/11/30/ARTIEPGaFuIHwhIJykptyScV261130.shtml",
+          "title": "三名航天员顺利出舱，天宫神秘礼物揭晓",
+          "origin": "CCTV",
+          "time": 1795995292
+        },
+        {
+          "link": "https://www.news.cn/tech/20261130/4abeba21f05f4360ad4c8c4d36082dde/c.html",
+          "title": "航天员张志远揭秘来自天宫的神秘礼物",
+          "origin": "新华网",
+          "time": 1795968000
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739792.shtml",
+          "title": "神舟二十三号载人飞船返回舱成功着陆",
+          "origin": "中新网",
+          "time": 1795989120
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1795994286129415.html",
+          "title": "航天员张志远揭秘来自天宫的神秘礼物",
+          "origin": "新京报",
+          "time": 1795994430
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4UETc75h0zP",
+          "title": "神舟二十三号载人飞船返回舱成功着陆",
+          "origin": "环球网",
+          "time": 1795993382
+        },
+        {
+          "link": "https://news.ifeng.com/c/8ySmnnz2mcd",
+          "title": "航天员穆罕默德·齐尚·阿里已经出舱",
+          "origin": "凤凰网",
+          "time": 1795990380
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739799.shtml",
+          "title": "巴基斯坦航天员齐尚·阿里已经出舱",
+          "origin": "中新网",
+          "time": 1795990680
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739797.shtml",
+          "title": "来自香港的航天员黎家盈已经出舱",
+          "origin": "中新网",
+          "time": 1795990140
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/11-30/10739796.shtml",
+          "title": "来自香港的航天员黎家盈正在出舱",
+          "origin": "中新网",
+          "time": 1795990080
+        },
+        {
+          "link": "https://news.ifeng.com/c/8ySvCuybTWN",
+          "title": "航天员张志远揭秘天宫的神秘礼物",
+          "origin": "凤凰网",
+          "time": 1795990680
+        },
+        {
+          "link": "https://www.tmtpost.com/nictation/8222613.html",
+          "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
+          "origin": "钛媒体",
+          "time": 1796013180
+        },
+        {
+          "link": "https://www.stdaily.com/web/gdxw/2026-11/30/content_621642.html",
+          "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
+          "origin": "科技日报",
+          "time": 1796016587
+        },
+        {
+          "link": "https://www.stdaily.com/web/gdxw/2026-11/30/content_621640.html",
+          "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
+          "origin": "科技日报",
+          "time": 1796016068
+        },
+        {
+          "link": "https://news.cctv.com/2026/11/30/ARTIrANFTqdrqV3I48kwzw9j261130.shtml",
+          "title": "巴基斯坦总统祝贺神舟载人飞船安全返回",
+          "origin": "CCTV",
+          "time": 1796021710
+        },
+        {
+          "link": "https://news.cctv.com/2026/11/30/ARTIf959wT2pSdD26melmiJp261130.shtml",
+          "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
+          "origin": "CCTV",
+          "time": 1796015053
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4UEfJTOt2Vx",
+          "title": "搭乘神舟二十三号载人飞船返回的3名航天员平安抵京",
+          "origin": "环球网",
+          "time": 1796013028
+        },
+        {
+          "link": "http://www.infzm.com/contents/346147",
+          "title": "太空出差189天，中国香港航天员黎家盈回家了",
+          "origin": "南方周末",
+          "time": 1796018400
+        }
+      ],
+      "summary": "神舟二十三号载人飞船返回舱于2026年11月30日凌晨在东风着陆场成功着陆，航天员张志远、黎家盈、穆罕默德·齐尚·阿里安全顺利出舱，身体状态良好，随后搭乘飞船返回的3名航天员平安抵京。此次任务为首次中外航天员联合飞行，取得圆满成功。来自中国香港的黎家盈在轨驻留189天，成为中国单次在轨驻留时间最长的女航天员，也是首位进入中国空间站的香港籍航天员。"
+    },
+    {
+      "title": "SpaceX与特斯拉接近达成全股票合并协议",
+      "tags": [
+        "SpaceX",
+        "特斯拉",
+        "合并",
+        "马斯克"
+      ],
+      "links": [
+        {
+          "link": "https://www.cnbeta.com.tw/articles/tech/1588506.htm",
+          "title": "马斯克商业帝国或迎史上最大合并 SpaceX与特斯拉接近达成全股票交易",
+          "origin": "cnBeta",
+          "time": 1796018760
+        },
+        {
+          "link": "https://original.ifeng.com/c/8ySqaA60UJK",
+          "title": "美媒曝SpaceX与特斯拉接近达成合并协议，马斯克本人不得参与谈判",
+          "origin": "凤凰科技",
+          "time": 1795990391
+        },
+        {
+          "link": "https://news.futunn.com/post/1005921496/the-musk-empire-takes-shape-tesla-and-spacex-close-to",
+          "title": "马斯克帝国成型，特斯拉与SpaceX接近年底前合并，细节逐步流出",
+          "origin": "富途牛牛",
+          "time": 1795998031
+        },
+        {
+          "link": "https://wallstreetcn.com/articles/3786945",
+          "title": "马斯克帝国成型，特斯拉与SpaceX接近年底前合并，细节逐步流出",
+          "origin": "华尔街见闻",
+          "time": 1795997858
+        },
+        {
+          "link": "https://www.cnbeta.com.tw/articles/tech/1588480.htm",
+          "title": "SpaceX否认伊朗使用星链攻击美军 要求《华盛顿邮报》撤稿道歉",
+          "origin": "cnBeta",
+          "time": 1795995540
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1169/1169481.htm",
+          "title": "造火箭和造汽车的要合体，曝马斯克的SpaceX、特斯拉将合并",
+          "origin": "快科技",
+          "time": 1795997700
+        },
+        {
+          "link": "https://news.futunn.com/post/1005920022/iran-allegedly-used-starlink-to-support-attacks-on-us-forces",
+          "title": "伊朗被曝利用星链支持袭击美军，马斯克旗下SpaceX强硬否认",
+          "origin": "富途牛牛",
+          "time": 1795995000
+        },
+        {
+          "link": "https://original.ifeng.com/c/8ySqaA60UMt",
+          "title": "SpaceX否认伊朗使用星链攻击美军，要求美媒撤稿并道歉",
+          "origin": "凤凰科技",
+          "time": 1795991533
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4UENv2eyuey",
+          "title": "美媒：伊朗未经授权使用星链，马斯克大怒",
+          "origin": "环球网",
+          "time": 1795983819
+        },
+        {
+          "link": "https://huacheng.gz-cmc.com/pages/2026/11/30/28066f1d92d449b3ad3405fa5a0dc0ce.html",
+          "title": "SpaceX否认伊朗使用星链对美军发动袭击",
+          "origin": "花城",
+          "time": 1795991880
+        }
+      ],
+      "summary": "据知情人士透露，SpaceX与特斯拉正接近达成全股票合并协议，交易有望成为史上规模最大的企业并购案，可能在今年年底前或之后不久敲定，但谈判仍存拖延可能。SpaceX市值约1.8万亿美元，特斯拉约1.6万亿美元。马斯克认为两家公司在人工智能模型、芯片设计、数据中心及消费产品AI应用等领域业务重叠日益增多，加强协作将带来更大益处。双方已成立由独立董事组成的特别委员会讨论合并事宜，核心议题之一是换股比例，投资者预计需向特斯拉股东提供约20%或更高溢价。交易须获特斯拉半数以上股份投票赞成，并需通过欧盟、中国等监管机构审查，还可能面临各州检察长反对。由于利益冲突，马斯克被排除在谈判之外。他曾于今年10月表示两家公司已成立特别委员会。这笔交易将是马斯克围绕人工智能重塑商业帝国的最新举措。"
+    },
+    {
+      "title": "韩国警方调查已故“满分学霸”涉嫌AI作弊案",
+      "tags": [
+        "韩国",
+        "AI作弊",
+        "高考",
+        "警方调查"
+      ],
+      "links": [
+        {
+          "link": "http://www.chinanews.com//gj/2026/11-30/10739898.shtml",
+          "title": "韩国已故满分学霸涉嫌AI作弊 警方扣押手机展开调查",
+          "origin": "中新网",
+          "time": 1796005140
+        },
+        {
+          "link": "https://3g.china.com/act/news/10000169/20261130/49920549.html",
+          "title": "韩国已故满分学霸涉嫌AI作弊 警方扣押手机展开调查",
+          "origin": "中国网",
+          "time": 1796021336
+        },
+        {
+          "link": "https://www.news.cn/world/20261130/2153f063f66b498aa422f30f586d9293/c.html",
+          "title": "韩国警方调查已故满分学霸涉嫌AI作弊案",
+          "origin": "新华网",
+          "time": 1795968000
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4UEX3BkKKD2",
+          "title": "韩国警方调查已故满分学霸涉嫌AI作弊案",
+          "origin": "环球网",
+          "time": 1795999153
+        }
+      ],
+      "summary": "韩国一名涉嫌利用人工智能作弊获得满分的考生李真祐死亡后，警方继续展开调查。李真祐曾在今年法学资格考试中取得满分，并于2026学年度高考中获得全科目第1等级，被首尔大学录取。此前他的高考成绩并不突出，成绩大幅跃升引发外界质疑。11月18日，两家律师事务所举报其涉嫌作弊，警方启动调查。李真祐曾表示将直播做题证明实力，但未现身，当天被发现在首尔一家旅馆身亡。警方已搜查其本人及亲属住所和存放高考试卷的高中，扣押手机等个人物品及高考试卷，搜查令所列罪名包括以欺骗手段妨害公务、妨害商业活动及诈骗。警方正在调查其是否作弊、作弊手段以及是否存在同伙。"
+    },
+    {
+      "title": "亚马逊拟对外销售自研AI芯片，向英伟达发起挑战",
+      "tags": [
+        "亚马逊",
+        "AI芯片",
+        "英伟达",
+        "Trainium3",
+        "云计算"
+      ],
+      "links": [
+        {
+          "link": "https://news.mydrivers.com/1/1169/1169558.htm",
+          "title": "亚马逊自研芯片反超英伟达GB300，推理利润率达到73.5%",
+          "origin": "快科技",
+          "time": 1796007840
+        },
+        {
+          "link": "https://m.ithome.com/html/1034264.htm",
+          "title": "挑战英伟达，亚马逊拟向其他企业出售自研 AI 芯片",
+          "origin": "IT之家",
+          "time": 1795995717
+        },
+        {
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-11-30/doc-inkannmr3352361.shtml",
+          "title": "亚马逊拟对外销售自研AI芯片 向英伟达发起挑战",
+          "origin": "新浪新闻",
+          "time": 1796005517
+        },
+        {
+          "link": "https://www.cnbeta.com.tw/articles/tech/1588514.htm",
+          "title": "亚马逊拟对外销售自研AI芯片 向英伟达发起挑战",
+          "origin": "cnBeta",
+          "time": 1796019180
+        }
+      ],
+      "summary": "亚马逊计划对外销售其自主研发的AI芯片，包括即将推出的Trainium4，挑战英伟达、AMD和谷歌等厂商。亚马逊CEO安迪·贾西表示，若将芯片对外销售（包括卖给AWS），芯片制造部门可能成为年收入达500亿美元的业务，现有芯片业务同比增速已超100%。SemiAnalysis分析显示，Trainium3搭配vLLM运行GLM-5.3模型时估算利润率达73.5%，超过英伟达GB300搭配SGLang的53%，主要得益于更低的硬件成本：Trainium3单颗加速器每小时成本约1.05美元，GB300约2.31美元，尽管其FP4算力和HBM带宽均低于GB300。不过该结果为特定测试条件下的模型测算，并非厂商实际经营利润，且Trainium3在预填充阶段部分延迟测试中仍落后GB300。亚马逊仍需解决台积电产能供应、软件易用性以及大客户集中等挑战。"
+    },
+    {
+      "title": "教育部发布《中小学生人工智能素养框架（2026年版）》",
+      "tags": [
+        "人工智能教育",
+        "中小学生",
+        "教育部",
+        "素养框架"
+      ],
+      "links": [
+        {
+          "link": "http://www.chinanews.com//edu/2026/11-30/10739984.shtml",
+          "title": "教育部发布《素养框架》，培养学生安全、规范应用人工智能",
+          "origin": "中新网",
+          "time": 1796010600
+        },
+        {
+          "link": "https://huacheng.gz-cmc.com/pages/2026/11/30/51dea956e5e5493ab588c3164c3f5ff6.html",
+          "title": "更好提升中小学生人工智能素养，教育部发布《素养框架》",
+          "origin": "花城",
+          "time": 1796004300
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1796003582129506.html",
+          "title": "更好提升中小学生人工智能素养  教育部发布《素养框架》",
+          "origin": "新京报",
+          "time": 1796004251
+        },
+        {
+          "link": "https://www.news.cn/fortune/20261130/b4a00a33a69b42939dd030ccfce9f058/c.html",
+          "title": "教育部：将学生人工智能素养纳入教育质量评估体系",
+          "origin": "新华网",
+          "time": 1795968000
+        }
+      ],
+      "summary": "教育部办公厅近日印发《中小学生人工智能素养框架（2026年版）》，构建面向智能时代的人工智能素养培育体系。框架遵循学生成长规律，分小学、初中、高中三个学段提出培养要求：小学注重感知体验，初中注重理解应用，高中注重综合创新。框架包含价值观、知识、技能、思维四个维度共12项指标，将风险防范要求融入培育全过程，引导学生辩证看待人工智能、提升辨识能力、安全规范应用人工智能。教育部要求各地将学生人工智能素养纳入教育质量评估体系和学生综合素质评价体系，建立常态化监测机制，并加强师资队伍建设和资源建设，同时鼓励采用表现性评价方式，避免演变为新的应试指标。"
+    },
+    {
+      "title": "魏建军：汽车4年一换代才合理，换代过快伤害用户",
+      "tags": [
+        "魏建军",
+        "汽车换代",
+        "长城汽车",
+        "汽车出海",
+        "行业竞争"
+      ],
+      "links": [
+        {
+          "link": "https://tech.ifeng.com/c/8yTJKifX2ku",
+          "title": "新车上市越快，老车主越吃亏，魏建军：汽车4年一换代才合理",
+          "origin": "凤凰科技",
+          "time": 1796011961
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1169/1169588.htm",
+          "title": "新车上市越快 老车主越吃亏，魏建军：汽车4年一换代才合理",
+          "origin": "快科技",
+          "time": 1796011920
+        },
+        {
+          "link": "https://www.cnbeta.com.tw/articles/tech/1588530.htm",
+          "title": "新车上市越快老车主越吃亏 魏建军：汽车4年一换代才合理",
+          "origin": "cnBeta",
+          "time": 1796019720
+        }
+      ],
+      "summary": "长城汽车董事长魏建军在采访中表示，2027年新品投放节奏放缓是合理的。他认为一个平台10年推出两代车、通常4年以上换代较为合理，小众车型甚至可七八年不换代，并称换代过快事实上是对用户的伤害：新车推出导致上一代车型迅速贬值，汽车作为家庭重要耐用资产，过快贬值不利于长期持有并带来售后成本；车型更新频次太高会分散单款车型保有量，增加配件供应压力和维修成本，部分车型重智能化配置却忽略后期维修便利性。他呼吁保持4年一换代的健康节奏，并以特斯拉Model 3、Model Y为例。谈及出海，他表示2026年1至10月国内汽车累计出口927.1万辆、同比上涨65.1%，认可国产车在电动化、智能化与性价比上的优势，同时提醒避免海外恶性竞争，重视品牌撤出后形成孤儿车的风险，建议确立长期战略、完善产品矩阵。"
+    },
+    {
+      "title": "Axiom在Claude辅助证明黎曼猜想9天后获扩展黎曼假设新突破",
+      "tags": [
+        "AI数学",
+        "Axiom",
+        "黎曼猜想",
+        "形式化证明",
+        "融资"
+      ],
+      "links": [
+        {
+          "link": "https://www.cnbeta.com.tw/articles/tech/1588520.htm",
+          "title": "Claude攻克黎曼猜想9天后 中国00后女生创办的AI公司再获新突破",
+          "origin": "cnBeta",
+          "time": 1796019540
+        },
+        {
+          "link": "https://original.ifeng.com/c/8yTA8iagfrT",
+          "title": "Claude攻克黎曼猜想9天后，中国00后创办的AI公司获新突破",
+          "origin": "凤凰科技",
+          "time": 1796004574
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yTKFzeHrKq",
+          "title": "超10亿元，无锡端侧AI芯片公司获新融资",
+          "origin": "凤凰科技",
+          "time": 1796012949
+        }
+      ],
+      "summary": "AI数学初创公司Axiom宣布，在Anthropic数学家借助Claude证明黎曼猜想仅9天后，进一步证明了全实数域和CM数域相关的扩展黎曼假设，并找到证明广义拉马努金-彼得松猜想的新路径，两项成果均采用Lean形式化语言完成并在GitHub公开。Axiom由2001年出生于广州的洪乐潼创办，她曾就读麻省理工学院并获摩根奖，2025年从斯坦福退学创业，目标是打造自主解决数学难题的“AI数学家”。今年3月公司完成2亿美元A轮融资，估值超16亿美元。不过，其扩展黎曼假设证明仍将三项已发表定理作为公理引入，尚未在Lean中完成对这些定理本身的证明，两项成果也尚未获Lean及Mathlib社区独立验证。"
+    },
+    {
+      "title": "腾讯正式发布AI原生语音助手Chatterfly",
+      "tags": [
+        "腾讯",
+        "AI语音助手",
+        "Chatterfly",
+        "语音输入",
+        "AI生产力"
+      ],
+      "links": [
+        {
+          "link": "https://news.mydrivers.com/1/1169/1169597.htm",
+          "title": "腾讯正式发布AI原生语音助手Chatterfly：不必想好，开口就",
+          "origin": "快科技",
+          "time": 1796013540
+        },
+        {
+          "link": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkanwzm3301075.shtml",
+          "title": "腾讯正式发布AI原生语音助手Chatterfly",
+          "origin": "新浪新闻",
+          "time": 1796019514
+        },
+        {
+          "link": "https://www.tmtpost.com/nictation/8222639.html",
+          "title": "腾讯发布AI原生语音助手Chatterfly",
+          "origin": "钛媒体",
+          "time": 1796014080
+        }
+      ],
+      "summary": "11月30日，腾讯正式发布AI原生语音助手Chatterfly，产品理念为“不必想好，开口就好”。该产品依托腾讯天籁语音技术，可智能识别语义并理解用户意图，支持查信息、写文稿、改内容等操作，实现从输入到执行。Chatterfly采用“语音+Skills”模式，首期上线工作汇报、会议纪要、项目推进、营销文案、备忘与待办及VibeCoding提示词优化六个技能，并支持语音指令执行、翻译及个人词库导入。目前已覆盖macOS、Windows、iOS、Android四端，用户可通过官网下载体验。"
+    },
+    {
+      "title": "AI数据中心快速扩建引发欧洲多地民众抗议",
+      "tags": [
+        "AI数据中心",
+        "欧洲抗议",
+        "能源消耗",
+        "环境监管"
+      ],
+      "links": [
+        {
+          "link": "https://m.ithome.com/html/1034396.htm",
+          "title": "AI 数据中心建到家门口，欧洲多地民众抗议",
+          "origin": "IT之家",
+          "time": 1796015077
+        },
+        {
+          "link": "https://www.163.com/dy/article/LD02T7TB0511B8LM.html?f=post1603_tab_news",
+          "title": "AI数据中心建到家门口，欧洲多地民众抗议",
+          "origin": "网易号",
+          "time": 1796016204
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yQ6wTYEzBq",
+          "title": "AI数据中心建到家门口，欧洲多地民众抗议",
+          "origin": "凤凰科技",
+          "time": 1796015077
+        }
+      ],
+      "summary": "随着AI热潮兴起，欧洲各地数据中心快速扩建，引发多地社区反对。在爱尔兰纳斯镇，居民抗议微软拟建数据中心距住宅仅130米，担忧施工噪音、污染及健康安全，民间组织呼吁暂停审批新项目。官方数据显示，爱尔兰去年数据中心用电量占全国计量用电量的23%，而2015年仅为5%。11月，欧洲活动人士发起“停止肮脏数据中心”联合示威，芬兰约3000人参加，该国约160个数据中心项目处于规划阶段。芬兰当局叫停两处地块前期工作，原因包括违规砍伐森林和缺少环境影响评估；一份要求收紧监管的公民倡议获超10万人签名。比利时当局因规划许可问题叫停谷歌一处数据中心项目，希腊相关项目遭起诉，法国有镇长和议员集体辞职抗议，法国议会建议暂停审批非欧洲企业项目。德国、英国苏格兰及伦敦东部亦有抵制活动。欧盟计划七年内将数据中心总容量扩大两倍，并提议设立环境能效评级。"
+    },
+    {
+      "title": "腾讯Marvis与铭凡达成系统级预装合作，AI管家成为迷你主机出厂配置",
+      "tags": [
+        "腾讯Marvis",
+        "铭凡",
+        "AI管家",
+        "系统级预装",
+        "迷你主机"
+      ],
+      "links": [
+        {
+          "link": "https://news.mydrivers.com/1/1169/1169576.htm",
+          "title": "腾讯 Marvis 与铭凡达成系统级预装合作，AI 管家成为迷你",
+          "origin": "快科技",
+          "time": 1796010300
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1169/1169583.htm",
+          "title": "买电脑送AI管家，腾讯Marvis牵手铭凡：开机就让AI干活",
+          "origin": "快科技",
+          "time": 1796011320
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1169/1169534.htm",
+          "title": "铭凡与腾讯Marvis达成系统级预装合作",
+          "origin": "快科技",
+          "time": 1796006280
+        }
+      ],
+      "summary": "11月30日，腾讯旗下操作系统层级个人AI管家Marvis与迷你主机品牌铭凡（MINISFORUM）宣布达成系统级预装合作，Marvis将随整机操作系统一同预置，成为铭凡迷你主机的出厂配置，首批机型即日起在铭凡官方电商平台开售，铭凡也成为首家与Marvis达成系统级预装合作的迷你主机品牌。首批预装机型覆盖铭凡X1 PRO与UM PLUS两大系列共七款，全部预装Windows 11系统，其中X1 PRO搭载AMD Ryzen AI 9 HX 470、HX 370与Ryzen 7 255处理器，顶配整机AI算力最高86 TOPS，支持离线部署大模型。用户开机即可用自然语言调度本地文件与文档、管理应用与系统设置，并支持手机端跨端远控。Marvis自今年5月发布以来，硬件版图已覆盖Windows与Mac桌面端、PC整机、芯片层及NAS场景，并与麒麟、统信等国产操作系统完成适配。"
+    },
+    {
+      "title": "伊朗货币里亚尔汇率再创新低，跌破1美元兑换300万里亚尔",
+      "tags": [
+        "伊朗里亚尔",
+        "汇率新低",
+        "通货膨胀",
+        "经济制裁"
+      ],
+      "links": [
+        {
+          "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1222479&sid=21",
+          "title": "伊朗货币里亚尔汇率再创新低，跌破1美元兑换300万里亚尔",
+          "origin": "上观",
+          "time": 1796014145
+        },
+        {
+          "link": "https://www.news.cn/world/20261130/37e935fab8c6437ea8574a63e12debdd/c.html",
+          "title": "伊朗货币里亚尔汇率再创新低",
+          "origin": "新华网",
+          "time": 1795968000
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4UEi1O0WSUs",
+          "title": "伊朗货币里亚尔汇率再创新低",
+          "origin": "环球网",
+          "time": 1796017575
+        },
+        {
+          "link": "https://finance.sina.com.cn/jjxw/2026-11-30/doc-inkanwzp0064546.shtml",
+          "title": "伊朗货币里亚尔汇率再创新低",
+          "origin": "新浪新闻",
+          "time": 1796020154
+        }
+      ],
+      "summary": "据多家媒体报道，伊朗货币里亚尔对美元汇率29日创历史新低，跌破1美元兑换300万里亚尔。美国2018年单方面退出伊朗核问题全面协议前，里亚尔对美元汇率约为1美元兑换近4万里亚尔，约一年前为1美元兑换115万里亚尔，上周跌至260万里亚尔。伊朗央行公布的官方汇率为1美元兑换196万里亚尔。经济分析师指出，美国和以色列挑起的战事和国际制裁给伊朗经济带来沉重压力，政府为弥补财政赤字过度印钞等系统性问题也加剧了通胀。伊朗央行行长表示正尽力维持市场稳定。伊朗10月同比通胀率达88.7%，食品价格同比上涨超113%。第一副总统表示政府正采取措施遏制物价上涨。"
+    },
+    {
+      "title": "公安部网安局公布10起黑客犯罪典型案例",
+      "tags": [
+        "黑客犯罪",
+        "净网行动",
+        "网络安全",
+        "典型案例",
+        "公安"
+      ],
+      "links": [
+        {
+          "link": "https://m.ithome.com/html/1034277.htm",
+          "title": "窃取医院专家号、篡改加油机数据，公安部网安局发布依法严厉打击黑客犯罪 10 起典型案例",
+          "origin": "IT之家",
+          "time": 1795997579
+        },
+        {
+          "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1222321&sid=21",
+          "title": "公安部网安局发布依法严厉打击黑客犯罪10起典型案例",
+          "origin": "上观",
+          "time": 1795997469
+        },
+        {
+          "link": "http://www.chinanews.com//sh/2026/11-30/10739819.shtml",
+          "title": "公安部网安局发布依法严厉打击黑客犯罪10起典型案例",
+          "origin": "中新网",
+          "time": 1795997160
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1795996840129438.html",
+          "title": "公安部网安局发布依法严厉打击黑客犯罪10起典型案例",
+          "origin": "新京报",
+          "time": 1795997330
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4UEVsimjFL2",
+          "title": "公安部网安局发布依法严厉打击黑客犯罪10起典型案例",
+          "origin": "环球网",
+          "time": 1795997190
+        },
+        {
+          "link": "https://news.cctv.com/2026/11/30/ARTITMl9PJYEw1o8CsCknQ6x261130.shtml",
+          "title": "公安部网安局发布依法严厉打击黑客犯罪10起典型案例",
+          "origin": "CCTV",
+          "time": 1796002319
+        }
+      ],
+      "summary": "公安机关网安部门持续推进“净网—2026”专项行动，依法严厉打击黑客犯罪，并于11月30日公布10起典型案例，涉及山西、内蒙古、上海、江苏、浙江、福建、山东、广东、重庆、四川等地。案例包括利用黑客技术非法控制企业系统窃取账号密码和礼品卡、篡改加油机计量数据、开发抢票脚本抢占倒卖医院专家号、收购二手路由器植入木马搭建僵尸网络、使用勒索病毒实施攻击、篡改机动车环保检测数据、搭建钓鱼网站窃取用户信息、利用漏洞非法控制网络设备实施攻击、改装销售作弊电子秤、入侵企业AI算力服务器盗卖算力等。相关犯罪嫌疑人均已被属地公安机关依法采取刑事强制措施。"
+    },
+    {
+      "title": "美国阿拉斯加附近拉特群岛发生7.4级地震",
+      "tags": [
+        "地震",
+        "阿拉斯加",
+        "海啸预警",
+        "拉特群岛"
+      ],
+      "links": [
+        {
+          "link": "https://news.cctv.com/2026/11/30/ARTII4utGtFooddZRtKEC287261130.shtml",
+          "title": "拉特群岛7.4级地震或引发局地海啸 不会对我国沿岸造成影响",
+          "origin": "CCTV",
+          "time": 1796010446
+        },
+        {
+          "link": "http://www.chinanews.com//gj/2026/11-30/10739996.shtml",
+          "title": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
+          "origin": "中新网",
+          "time": 1796011200
+        },
+        {
+          "link": "https://huacheng.gz-cmc.com/pages/2026/11/30/87a35d99329245789f9b2306e633b4ad.html",
+          "title": "拉特群岛发生7.4级地震，美国发布海啸预警",
+          "origin": "花城",
+          "time": 1796015940
+        },
+        {
+          "link": "http://www.chinanews.com//gj/2026/11-30/10739985.shtml",
+          "title": "美国阿拉斯加附近海域发生7.4级地震",
+          "origin": "中新网",
+          "time": 1796009580
+        },
+        {
+          "link": "http://www.chinanews.com//gj/shipin/2026/11-30/news1076389.shtml",
+          "title": "美国阿拉斯加附近海域发生7.4级地震",
+          "origin": "中新网",
+          "time": 1796017080
+        },
+        {
+          "link": "https://www.news.cn/world/20261130/61607cadd5604ac7a586345f8afc37a0/c.html",
+          "title": "拉特群岛发生7.4级地震",
+          "origin": "新华网",
+          "time": 1795968000
+        }
+      ],
+      "summary": "据中国地震台网正式测定，11月30日11时07分，拉特群岛（北纬51.80度，东经177.00度）发生7.4级地震，震源深度10千米。该群岛位于美国阿拉斯加附近海域。自然资源部海啸预警中心根据初步地震参数判断，地震可能会在震源周围引发局地海啸，但不会对我国沿岸造成影响。美方已发布海啸预警。"
+    },
+    {
+      "title": "百度拟首次派发现金股息 董事会12月10日审议",
+      "tags": [
+        "百度",
+        "现金股息",
+        "股东回报",
+        "AI业务"
+      ],
+      "links": [
+        {
+          "link": "https://finance.sina.com.cn/tech/shenji/2026-11-30/doc-inkannmn8076166.shtml",
+          "title": "百度拟首次派发现金股息，相关决议12月10日作出",
+          "origin": "新浪新闻",
+          "time": 1796002739
+        },
+        {
+          "link": "https://www.cnbeta.com.tw/articles/tech/1588512.htm",
+          "title": "百度拟首次派发现金股息 相关决议12月10日作出",
+          "origin": "cnBeta",
+          "time": 1796019120
+        },
+        {
+          "link": "https://www.iheima.com/article-404837.html",
+          "title": "百度董事会12月10日将讨论首次现金分红",
+          "origin": "i黑马",
+          "time": 1796008200
+        }
+      ],
+      "summary": "百度集团11月30日在港交所公告，董事会将于2026年12月10日召开会议，审议首次现金股息相关事项。若董事会决定推进，将以董事会决议案方式批准宣派及派付首次现金股息，以提升股东回报。这是百度自上市以来首次披露现金派息安排，此前公司在第三季度财报电话会上已预计年底前宣布首次派息。除派息外，百度还计划在现有授权范围内继续适当规模回购。第三季度百度AI业务收入132亿元，占一般性业务收入53%，连续三个季度占比过半；AI云基础设施收入同比增长94%。截至第三季度末，百度净现金约1330亿元，当季经营现金流28亿元，连续第五个季度为正。"
+    },
+    {
+      "title": "西班牙首相桑切斯承认败选 特朗普称是“好消息”",
+      "tags": [
+        "西班牙大选",
+        "桑切斯败选",
+        "国际反应"
+      ],
+      "links": [
+        {
+          "link": "http://www.chinanews.com//gj/2026/11-30/10739813.shtml",
+          "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声",
+          "origin": "中新网",
+          "time": 1795995420
+        },
+        {
+          "link": "https://www.jiemian.com/article/15388557.html",
+          "title": "西班牙首相桑切斯败选，特朗普幸灾乐祸",
+          "origin": "界面新闻",
+          "time": 1796021978
+        },
+        {
+          "link": "https://www.news.cn/world/20261130/42777f6402f74d6a8bbc95fe9b3b56ff/c.html",
+          "title": "桑切斯承认败选",
+          "origin": "新华网",
+          "time": 1795968000
+        }
+      ],
+      "summary": "西班牙于11月29日举行议会选举，初步计票结果显示中右翼人民党获得众议院最多席位。首相桑切斯当晚致电人民党领导人费霍，承认败选并祝贺对方获胜，表示工人社会党将领导反对派，继续捍卫公共服务和社会权利。美国总统特朗普对此表示这是“好消息”，认为桑切斯执政表现糟糕、理应输掉选举；法国总统马克龙祝贺费霍，表示愿与其携手合作建设更强大、更具自主性的欧洲，同时感谢桑切斯多年来的合作；意大利总理梅洛尼也向人民党胜选表示祝贺，称此次选举高投票率向欧洲释放积极信号，并期待开展合作。"
+    }
   ]
 }
