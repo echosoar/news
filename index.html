@@ -1980,8 +1980,9 @@
         matched.forEach(({ item, description }) => {
           used.add(item);
           const titleText = String(item?.title || "").trim() || "未命名热点";
+          const paragraphDescription = description.replace(/。\s*/g, "。\n\n").trimEnd();
           sections.push(`#### ${titleText}`);
-          sections.push(description);
+          sections.push(paragraphDescription);
         });
       });
       return sections.join("\n\n");
