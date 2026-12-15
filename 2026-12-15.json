@@ -1,5 +1,243 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-14T19:56:03Z",
-  "summary": []
+  "generated_at": "2026-12-15T02:24:37Z",
+  "summary": [
+    {
+      "title": "甘肃会宁发生5.8级地震 搜救基本结束 苹果宣布捐款驰援灾区",
+      "tags": [
+        "甘肃会宁",
+        "5.8级地震",
+        "救援",
+        "苹果捐款"
+      ],
+      "links": [
+        {
+          "link": "http://www.chinanews.com//sh/shipin/2026/12-15/news1077879.shtml",
+          "title": "中新社记者抵达会宁5.8级地震震中 降雪仍在持续 现场搜救基本结束",
+          "origin": "中新网",
+          "time": 1797281460
+        },
+        {
+          "link": "https://www.jiemian.com/article/15446340.html",
+          "title": "甘肃会宁5.8级地震有三个特点，近几日仍存发生4至5级地震的可能",
+          "origin": "界面新闻",
+          "time": 1797296731
+        },
+        {
+          "link": "http://www.chinanews.com//sh/shipin/cns/2026/12-15/news1077886.shtml",
+          "title": "甘肃会宁5.8级地震：搜救基本结束 仍存在4至5级地震可能",
+          "origin": "中新网",
+          "time": 1797292920
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1173/1173286.htm",
+          "title": "甘肃会宁发生5.8级地震 苹果宣布捐款驰援灾区",
+          "origin": "快科技",
+          "time": 1797266220
+        },
+        {
+          "link": "http://www.chinanews.com//tp/hd2011/2026/12-15/1214002.shtml",
+          "title": "会宁5.8级地震救援现场：道路艰难 逆行而上",
+          "origin": "中新网",
+          "time": 1797292560
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/15/ARTIhGVBIfQej77Hs6FFerOV261215.shtml",
+          "title": "会宁5.8级地震抢险救援工作加紧进行",
+          "origin": "CCTV",
+          "time": 1797264279
+        }
+      ],
+      "summary": "12月14日，甘肃会宁县发生5.8级地震。中新社记者抵达震中老君坡镇柳家岔村，现场降雪仍在持续，搜救工作基本结束，受灾群众正得到妥善安置，救援物资不断送往灾区。抢险救援工作加紧进行，人员搜救、伤员救治、群众安置等各项工作全力展开，以最大限度减少人员伤亡，保障灾区群众基本生活和温暖过冬。地震近几日仍存在发生4至5级地震的可能。苹果公司宣布捐款驰援灾区。"
+    },
+    {
+      "title": "隐私争议难平息，苹果无限期推迟Apple Watch AI监听功能",
+      "tags": [
+        "苹果",
+        "Apple Watch",
+        "隐私争议",
+        "AI监听"
+      ],
+      "links": [
+        {
+          "link": "https://tech.ifeng.com/c/8yq8erolbRH",
+          "title": "美国最高法院拒绝受理苹果上诉，Apple Watch血氧专利纠纷落幕",
+          "origin": "凤凰科技",
+          "time": 1797291058
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1173/1173315.htm",
+          "title": "苹果血氧专利纠纷再遭重挫，最高法院驳回Apple Watch上诉",
+          "origin": "快科技",
+          "time": 1797295200
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1173/1173308.htm",
+          "title": "隐私争议难平息，苹果无限期推迟Apple Watch AI监听功能",
+          "origin": "快科技",
+          "time": 1797292500
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yrpDKURRJh",
+          "title": "隐私争议持续，苹果无限期推迟Apple Watch两项AI功能",
+          "origin": "凤凰科技",
+          "time": 1797288835
+        }
+      ],
+      "summary": "苹果宣布无限期推迟Apple Watch的Siri Recap和Live Rewind两项AI监听与对话分析功能的公开发布。这两项功能原计划随watchOS 27.3更新上线，可监听对话生成摘要或回放最近15秒对话并转为文字记录，曾被列为Apple Watch Series 12与Ultra 4的核心卖点。苹果发言人表示，在继续完善功能并处理客户及社区反馈期间决定推迟公开发布，功能仍保留在开发者测试版和公开测试版中，但未给出正式上线时间表。测试评估显示功能实际表现不足以抵消潜在隐私代价，生成摘要实用性有限，且持续监听对话模式存在法律隐患，可能对各地窃听相关法规适用边界带来挑战。此外，Plaud、亚马逊、Granola、Otter等厂商已推出效果更优的同类方案。"
+    },
+    {
+      "title": "Apple智能正式在中国上线，iPhone、iPad和Mac均可调用千问",
+      "tags": [
+        "Apple智能",
+        "千问",
+        "iPhone",
+        "Siri",
+        "AI助手"
+      ],
+      "links": [
+        {
+          "link": "https://news.mydrivers.com/1/1173/1173293.htm",
+          "title": "国行Apple智能正式上线：iPhone、iPad和Mac可直接调用千问",
+          "origin": "快科技",
+          "time": 1797287460
+        },
+        {
+          "link": "https://www.chinaz.com/2026/1215/1794512.shtml",
+          "title": "国行Apple智能正式上线：iPhone、iPad和Mac可直接调用千问",
+          "origin": "站长之家",
+          "time": 1797296405
+        },
+        {
+          "link": "https://news.futunn.com/flash/1007336817/apple-intelligence-has-officially-launched-in-china-with-qwen-accessible",
+          "title": "Apple智能正式在中国上线，iPhone、iPad和Mac均可调用千问",
+          "origin": "富途牛牛",
+          "time": 1797291120
+        },
+        {
+          "link": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkeemcv2102361.shtml",
+          "title": "Apple智能上线，iPhone、iPad和Mac均可调用千问",
+          "origin": "新浪新闻",
+          "time": 1797296045
+        }
+      ],
+      "summary": "12月15日，Apple智能在中国正式上线，支持符合条件的iPhone、iPad和Mac机型。此前阿里巴巴与Apple达成合作，将千问集成至Apple智能，用户可在系统设置中自行启用千问，使用千问账户登录或选择“通过Apple登录”，系统在向千问发送问题、照片或文档前会先征得用户同意。用户可通过Siri直接向千问提问，也可选取文档梳理要点或针对照片细节提问，回答直接显示在Siri对话中；需要继续追问或完成商品查询、资料整理等任务时，可点击回答中的千问图标跳转至千问App继续处理。系统写作工具加入“千问创作”，支持起草文字和生成图片；iPhone用户还可通过视觉智能了解眼前物品，配备相机控制的机型长按相机控制即可打开，部分机型也可通过操作按钮或控制中心进入。用户更新系统后即可启用千问。"
+    },
+    {
+      "title": "特朗普称已与普京通话，俄乌同意圣诞节期间短暂停火",
+      "tags": [
+        "俄乌冲突",
+        "特朗普",
+        "普京",
+        "停火",
+        "国际新闻"
+      ],
+      "links": [
+        {
+          "link": "https://www.nbd.com.cn/articles/2026-12-14/4678317.html",
+          "title": "特朗普：已同普京通话，愿看到俄乌永久停火；美越签贸易协议；英伟达+华为昇腾联合训练",
+          "origin": "每经网",
+          "time": 1797286533
+        },
+        {
+          "link": "https://original.ifeng.com/c/8yrfvtKeVn2",
+          "title": "特朗普谈结束俄乌冲突：不能只靠普京，泽连斯基也得同意",
+          "origin": "凤凰网",
+          "time": 1797283440
+        },
+        {
+          "link": "https://www.tmtpost.com/nictation/8240292.html",
+          "title": "特朗普：已于13日同普京通话，愿看到俄乌永久停火",
+          "origin": "钛媒体",
+          "time": 1797294480
+        },
+        {
+          "link": "http://www.chinanews.com//gj/2026/12-15/10748701.shtml",
+          "title": "特朗普：已于13日同普京通话 愿看到俄乌永久停火",
+          "origin": "中新网",
+          "time": 1797287220
+        },
+        {
+          "link": "http://www.chinanews.com//gj/2026/12-15/10748703.shtml",
+          "title": "特朗普：已与普京通话 俄乌同意圣诞节短暂停火",
+          "origin": "中新网",
+          "time": 1797288660
+        }
+      ],
+      "summary": "据中国新闻网援引美国广播公司报道，美国总统特朗普当地时间14日在二十国集团领导人第二十一次峰会上表示，他当天刚与俄罗斯总统普京通话，俄乌双方同意在圣诞节期间实施短暂停火。特朗普称，双方敲定按传统圣诞节日期即12月25日实施一轮停火，俄罗斯和乌克兰将于12月24日、25日和26日实施“全面停火”。据报道，二十国集团峰会于12月14日至15日在美国佛罗里达州迈阿密举行。特朗普还表示，愿看到俄乌永久停火，结束冲突不能只靠普京，泽连斯基也须同意。"
+    },
+    {
+      "title": "习近平出席二十国集团领导人第二十一次峰会",
+      "tags": [
+        "习近平",
+        "二十国集团峰会",
+        "迈阿密",
+        "外交"
+      ],
+      "links": [
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-15/10748684.shtml",
+          "title": "习近平主席出席二十国集团领导人第二十一次峰会",
+          "origin": "中新网",
+          "time": 1797266040
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/15/ARTIVb6NNSK6BlyIrplnnyxG261215.shtml",
+          "title": "习近平出席二十国集团领导人第二十一次峰会",
+          "origin": "CCTV",
+          "time": 1797271972
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/15/ARTId9PqHY7RZ6JJFHY27Lma261215.shtml",
+          "title": "习近平出席二十国集团领导人第二十一次峰会",
+          "origin": "CCTV",
+          "time": 1797264624
+        },
+        {
+          "link": "https://www.wenweipo.com/a/202612/14/AP6b200fc2e4b028ec01981992.html",
+          "title": "习近平出席二十国集团领导人第二十一次峰会",
+          "origin": "文汇网",
+          "time": 1797264331
+        },
+        {
+          "link": "https://www.wenweipo.com/a/202612/15/AP6b209201e4b028ec01982128.html",
+          "title": "（有片）习近平出席二十国集团领导人第二十一次峰会",
+          "origin": "文汇网",
+          "time": 1797296713
+        }
+      ],
+      "summary": "当地时间2026年12月14日上午，国家主席习近平在美国迈阿密出席二十国集团领导人第二十一次峰会。相关报道由新华社发布，并配有现场图片。"
+    },
+    {
+      "title": "*ST动力隐瞒关联交易被罚，股民索赔启动",
+      "tags": [
+        "*ST岭南",
+        "退市",
+        "资金占用",
+        "投资者索赔",
+        "行政处罚"
+      ],
+      "links": [
+        {
+          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-15/doc-inkeemcr2650333.shtml",
+          "title": "面值退市摘牌落地，*ST岭南索赔两段区间征集",
+          "origin": "新浪新闻",
+          "time": 1797297658
+        },
+        {
+          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-15/doc-inkeemcr2646902.shtml",
+          "title": "*ST动力隐瞒关联交易被罚，股民索赔启动",
+          "origin": "新浪新闻",
+          "time": 1797297441
+        },
+        {
+          "link": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-15/doc-inkeemcr2647367.shtml",
+          "title": "*ST岭南摘牌退市，投资者索赔持续征集",
+          "origin": "新浪新闻",
+          "time": 1797297465
+        }
+      ],
+      "summary": "*ST岭南（002717）股票及岭南转债于2026年12月14日被摘牌，此前因连续20个交易日收盘价低于1元触及交易类强制退市。公司原实际控制人长期占用公司资金，2021年资金占用发生额54423.99万元，占净资产11.23%；公司还虚构苗木采购与工程进度，虚减2021年利润总额7527.50万元。2026年6月公司收到广东证监局行政处罚事先告知书。律师团队已启动投资者索赔登记，符合两类买入区间条件的亏损投资者可登记索赔，最终区间以法院认定为准。"
+    }
+  ]
 }
