@@ -1,30 +1,35 @@
 {
-  "generated_at": "2026-12-10T14:58:54Z",
+  "generated_at": "2026-12-15T05:41:28Z",
   "tags": [
     {
       "tag": "AI",
-      "count": 630,
+      "count": 663,
       "file": "tags/AI.json"
     },
     {
       "tag": "伊朗",
-      "count": 177,
+      "count": 180,
       "file": "tags/伊朗.json"
     },
     {
       "tag": "美国",
-      "count": 170,
+      "count": 171,
       "file": "tags/美国.json"
     },
     {
       "tag": "人工智能",
-      "count": 147,
+      "count": 153,
       "file": "tags/人工智能.json"
     },
     {
       "tag": "OpenAI",
-      "count": 135,
+      "count": 139,
       "file": "tags/OpenAI.json"
+    },
+    {
+      "tag": "特朗普",
+      "count": 132,
+      "file": "tags/特朗普.json"
     },
     {
       "tag": "科技",
@@ -32,14 +37,14 @@
       "file": "tags/科技.json"
     },
     {
-      "tag": "特朗普",
-      "count": 121,
-      "file": "tags/特朗普.json"
+      "tag": "英伟达",
+      "count": 127,
+      "file": "tags/英伟达.json"
     },
     {
-      "tag": "英伟达",
-      "count": 121,
-      "file": "tags/英伟达.json"
+      "tag": "Anthropic",
+      "count": 111,
+      "file": "tags/Anthropic.json"
     },
     {
       "tag": "国际",
@@ -47,13 +52,8 @@
       "file": "tags/国际.json"
     },
     {
-      "tag": "Anthropic",
-      "count": 103,
-      "file": "tags/Anthropic.json"
-    },
-    {
       "tag": "中国",
-      "count": 100,
+      "count": 101,
       "file": "tags/中国.json"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "tag": "苹果",
-      "count": 79,
+      "count": 81,
       "file": "tags/苹果.json"
     },
     {
@@ -73,48 +73,53 @@
     },
     {
       "tag": "霍尔木兹海峡",
-      "count": 74,
+      "count": 76,
       "file": "tags/霍尔木兹海峡.json"
     },
     {
-      "tag": "半导体",
-      "count": 64,
-      "file": "tags/半导体.json"
-    },
-    {
       "tag": "以色列",
-      "count": 62,
+      "count": 65,
       "file": "tags/以色列.json"
     },
     {
-      "tag": "IPO",
-      "count": 60,
-      "file": "tags/IPO.json"
-    },
-    {
-      "tag": "马斯克",
-      "count": 60,
-      "file": "tags/马斯克.json"
+      "tag": "半导体",
+      "count": 65,
+      "file": "tags/半导体.json"
     },
     {
       "tag": "黄仁勋",
-      "count": 60,
+      "count": 65,
       "file": "tags/黄仁勋.json"
     },
     {
+      "tag": "马斯克",
+      "count": 63,
+      "file": "tags/马斯克.json"
+    },
+    {
+      "tag": "IPO",
+      "count": 62,
+      "file": "tags/IPO.json"
+    },
+    {
       "tag": "中东局势",
-      "count": 59,
+      "count": 60,
       "file": "tags/中东局势.json"
     },
     {
       "tag": "俄罗斯",
-      "count": 52,
+      "count": 54,
       "file": "tags/俄罗斯.json"
     },
     {
       "tag": "特斯拉",
-      "count": 46,
+      "count": 48,
       "file": "tags/特斯拉.json"
+    },
+    {
+      "tag": "日本",
+      "count": 47,
+      "file": "tags/日本.json"
     },
     {
       "tag": "军事冲突",
@@ -122,24 +127,29 @@
       "file": "tags/军事冲突.json"
     },
     {
-      "tag": "日本",
-      "count": 43,
-      "file": "tags/日本.json"
-    },
-    {
-      "tag": "自然灾害",
-      "count": 42,
-      "file": "tags/自然灾害.json"
-    },
-    {
       "tag": "数据中心",
-      "count": 41,
+      "count": 43,
       "file": "tags/数据中心.json"
     },
     {
+      "tag": "自然灾害",
+      "count": 43,
+      "file": "tags/自然灾害.json"
+    },
+    {
       "tag": "外交",
-      "count": 40,
+      "count": 41,
       "file": "tags/外交.json"
+    },
+    {
+      "tag": "小米",
+      "count": 40,
+      "file": "tags/小米.json"
+    },
+    {
+      "tag": "网络安全",
+      "count": 40,
+      "file": "tags/网络安全.json"
     },
     {
       "tag": "中东",
@@ -147,9 +157,19 @@
       "file": "tags/中东.json"
     },
     {
-      "tag": "网络安全",
+      "tag": "俄乌冲突",
       "count": 38,
-      "file": "tags/网络安全.json"
+      "file": "tags/俄乌冲突.json"
+    },
+    {
+      "tag": "地震",
+      "count": 38,
+      "file": "tags/地震.json"
+    },
+    {
+      "tag": "大模型",
+      "count": 38,
+      "file": "tags/大模型.json"
     },
     {
       "tag": "乌克兰",
@@ -157,24 +177,14 @@
       "file": "tags/乌克兰.json"
     },
     {
-      "tag": "俄乌冲突",
-      "count": 36,
-      "file": "tags/俄乌冲突.json"
+      "tag": "事故",
+      "count": 34,
+      "file": "tags/事故.json"
     },
     {
-      "tag": "地震",
-      "count": 36,
-      "file": "tags/地震.json"
-    },
-    {
-      "tag": "小米",
-      "count": 36,
-      "file": "tags/小米.json"
-    },
-    {
-      "tag": "大模型",
-      "count": 35,
-      "file": "tags/大模型.json"
+      "tag": "无人机",
+      "count": 34,
+      "file": "tags/无人机.json"
     },
     {
       "tag": "美伊关系",
@@ -182,9 +192,9 @@
       "file": "tags/美伊关系.json"
     },
     {
-      "tag": "事故",
+      "tag": "iPhone",
       "count": 33,
-      "file": "tags/事故.json"
+      "file": "tags/iPhone.json"
     },
     {
       "tag": "人形机器人",
@@ -192,19 +202,14 @@
       "file": "tags/人形机器人.json"
     },
     {
-      "tag": "无人机",
-      "count": 32,
-      "file": "tags/无人机.json"
-    },
-    {
-      "tag": "iPhone",
-      "count": 31,
-      "file": "tags/iPhone.json"
-    },
-    {
       "tag": "腾讯",
-      "count": 31,
+      "count": 32,
       "file": "tags/腾讯.json"
+    },
+    {
+      "tag": "微软",
+      "count": 31,
+      "file": "tags/微软.json"
     },
     {
       "tag": "航天",
@@ -217,9 +222,9 @@
       "file": "tags/韩国.json"
     },
     {
-      "tag": "微软",
+      "tag": "DeepSeek",
       "count": 30,
-      "file": "tags/微软.json"
+      "file": "tags/DeepSeek.json"
     },
     {
       "tag": "灾害",
@@ -228,18 +233,13 @@
     },
     {
       "tag": "美军",
-      "count": 28,
+      "count": 30,
       "file": "tags/美军.json"
     },
     {
       "tag": "融资",
       "count": 28,
       "file": "tags/融资.json"
-    },
-    {
-      "tag": "DeepSeek",
-      "count": 27,
-      "file": "tags/DeepSeek.json"
     },
     {
       "tag": "机器人",
@@ -250,6 +250,16 @@
       "tag": "谷歌",
       "count": 27,
       "file": "tags/谷歌.json"
+    },
+    {
+      "tag": "GPT",
+      "count": 26,
+      "file": "tags/GPT.json"
+    },
+    {
+      "tag": "华为",
+      "count": 26,
+      "file": "tags/华为.json"
     },
     {
       "tag": "金融",
@@ -267,14 +277,14 @@
       "file": "tags/委内瑞拉.json"
     },
     {
-      "tag": "华为",
-      "count": 24,
-      "file": "tags/华为.json"
+      "tag": "开源",
+      "count": 25,
+      "file": "tags/开源.json"
     },
     {
-      "tag": "开源",
+      "tag": "伤亡",
       "count": 24,
-      "file": "tags/开源.json"
+      "file": "tags/伤亡.json"
     },
     {
       "tag": "收购",
@@ -282,14 +292,24 @@
       "file": "tags/收购.json"
     },
     {
+      "tag": "算力",
+      "count": 24,
+      "file": "tags/算力.json"
+    },
+    {
       "tag": "黎巴嫩",
       "count": 24,
       "file": "tags/黎巴嫩.json"
     },
     {
-      "tag": "GPT",
+      "tag": "Meta",
       "count": 23,
-      "file": "tags/GPT.json"
+      "file": "tags/Meta.json"
+    },
+    {
+      "tag": "人员伤亡",
+      "count": 23,
+      "file": "tags/人员伤亡.json"
     },
     {
       "tag": "具身智能",
@@ -297,29 +317,14 @@
       "file": "tags/具身智能.json"
     },
     {
-      "tag": "算力",
+      "tag": "救援",
       "count": 23,
-      "file": "tags/算力.json"
+      "file": "tags/救援.json"
     },
     {
       "tag": "芯片",
       "count": 23,
       "file": "tags/芯片.json"
-    },
-    {
-      "tag": "Meta",
-      "count": 22,
-      "file": "tags/Meta.json"
-    },
-    {
-      "tag": "伤亡",
-      "count": 22,
-      "file": "tags/伤亡.json"
-    },
-    {
-      "tag": "救援",
-      "count": 22,
-      "file": "tags/救援.json"
     },
     {
       "tag": "欧盟",
@@ -332,9 +337,24 @@
       "file": "tags/联合国.json"
     },
     {
+      "tag": "新能源汽车",
+      "count": 21,
+      "file": "tags/新能源汽车.json"
+    },
+    {
+      "tag": "欧洲",
+      "count": 21,
+      "file": "tags/欧洲.json"
+    },
+    {
       "tag": "沙特",
       "count": 21,
       "file": "tags/沙特.json"
+    },
+    {
+      "tag": "估值",
+      "count": 20,
+      "file": "tags/估值.json"
     },
     {
       "tag": "供应链",
@@ -342,9 +362,14 @@
       "file": "tags/供应链.json"
     },
     {
-      "tag": "欧洲",
+      "tag": "美股",
       "count": 20,
-      "file": "tags/欧洲.json"
+      "file": "tags/美股.json"
+    },
+    {
+      "tag": "SK海力士",
+      "count": 19,
+      "file": "tags/SK海力士.json"
     },
     {
       "tag": "制裁",
@@ -352,19 +377,9 @@
       "file": "tags/制裁.json"
     },
     {
-      "tag": "新能源汽车",
+      "tag": "应急响应",
       "count": 19,
-      "file": "tags/新能源汽车.json"
-    },
-    {
-      "tag": "SK海力士",
-      "count": 18,
-      "file": "tags/SK海力士.json"
-    },
-    {
-      "tag": "估值",
-      "count": 18,
-      "file": "tags/估值.json"
+      "file": "tags/应急响应.json"
     },
     {
       "tag": "军事行动",
@@ -382,9 +397,9 @@
       "file": "tags/菲律宾.json"
     },
     {
-      "tag": "人员伤亡",
+      "tag": "出口管制",
       "count": 17,
-      "file": "tags/人员伤亡.json"
+      "file": "tags/出口管制.json"
     },
     {
       "tag": "台积电",
@@ -395,6 +410,11 @@
       "tag": "安全",
       "count": 17,
       "file": "tags/安全.json"
+    },
+    {
+      "tag": "折叠屏",
+      "count": 17,
+      "file": "tags/折叠屏.json"
     },
     {
       "tag": "新能源",
@@ -412,9 +432,14 @@
       "file": "tags/空袭.json"
     },
     {
-      "tag": "美股",
+      "tag": "能源",
       "count": 17,
-      "file": "tags/美股.json"
+      "file": "tags/能源.json"
+    },
+    {
+      "tag": "自动驾驶",
+      "count": 17,
+      "file": "tags/自动驾驶.json"
     },
     {
       "tag": "Claude",
@@ -437,14 +462,19 @@
       "file": "tags/政策.json"
     },
     {
-      "tag": "能源",
+      "tag": "美联储",
       "count": 16,
-      "file": "tags/能源.json"
+      "file": "tags/美联储.json"
     },
     {
-      "tag": "自动驾驶",
+      "tag": "胡塞武装",
       "count": 16,
-      "file": "tags/自动驾驶.json"
+      "file": "tags/胡塞武装.json"
+    },
+    {
+      "tag": "中美关系",
+      "count": 15,
+      "file": "tags/中美关系.json"
     },
     {
       "tag": "加拿大",
@@ -457,14 +487,9 @@
       "file": "tags/埃博拉.json"
     },
     {
-      "tag": "折叠屏",
+      "tag": "科技股",
       "count": 15,
-      "file": "tags/折叠屏.json"
-    },
-    {
-      "tag": "胡塞武装",
-      "count": 15,
-      "file": "tags/胡塞武装.json"
+      "file": "tags/科技股.json"
     },
     {
       "tag": "英国",
@@ -472,24 +497,19 @@
       "file": "tags/英国.json"
     },
     {
+      "tag": "豆包",
+      "count": 15,
+      "file": "tags/豆包.json"
+    },
+    {
       "tag": "阿里巴巴",
       "count": 15,
       "file": "tags/阿里巴巴.json"
     },
     {
-      "tag": "中美关系",
-      "count": 14,
-      "file": "tags/中美关系.json"
-    },
-    {
       "tag": "公共卫生",
       "count": 14,
       "file": "tags/公共卫生.json"
-    },
-    {
-      "tag": "出口管制",
-      "count": 14,
-      "file": "tags/出口管制.json"
     },
     {
       "tag": "国际关系",
@@ -502,9 +522,9 @@
       "file": "tags/地缘政治.json"
     },
     {
-      "tag": "应急响应",
+      "tag": "字节跳动",
       "count": 14,
-      "file": "tags/应急响应.json"
+      "file": "tags/字节跳动.json"
     },
     {
       "tag": "无人机袭击",
@@ -517,14 +537,14 @@
       "file": "tags/星舰.json"
     },
     {
-      "tag": "科技股",
-      "count": 14,
-      "file": "tags/科技股.json"
+      "tag": "iOS",
+      "count": 13,
+      "file": "tags/iOS.json"
     },
     {
-      "tag": "豆包",
-      "count": 14,
-      "file": "tags/豆包.json"
+      "tag": "古巴",
+      "count": 13,
+      "file": "tags/古巴.json"
     },
     {
       "tag": "商业航天",
@@ -532,14 +552,14 @@
       "file": "tags/商业航天.json"
     },
     {
-      "tag": "字节跳动",
-      "count": 13,
-      "file": "tags/字节跳动.json"
-    },
-    {
       "tag": "政治",
       "count": 13,
       "file": "tags/政治.json"
+    },
+    {
+      "tag": "普京",
+      "count": 13,
+      "file": "tags/普京.json"
     },
     {
       "tag": "泥石流",
@@ -552,14 +572,14 @@
       "file": "tags/美伊冲突.json"
     },
     {
-      "tag": "美联储",
+      "tag": "航天发射",
       "count": 13,
-      "file": "tags/美联储.json"
+      "file": "tags/航天发射.json"
     },
     {
-      "tag": "iOS",
+      "tag": "亚马逊",
       "count": 12,
-      "file": "tags/iOS.json"
+      "file": "tags/亚马逊.json"
     },
     {
       "tag": "军事打击",
@@ -567,14 +587,14 @@
       "file": "tags/军事打击.json"
     },
     {
-      "tag": "古巴",
+      "tag": "卫星互联网",
       "count": 12,
-      "file": "tags/古巴.json"
+      "file": "tags/卫星互联网.json"
     },
     {
-      "tag": "普京",
+      "tag": "开源模型",
       "count": 12,
-      "file": "tags/普京.json"
+      "file": "tags/开源模型.json"
     },
     {
       "tag": "监管",
@@ -587,9 +607,24 @@
       "file": "tags/财报.json"
     },
     {
+      "tag": "中国公民",
+      "count": 11,
+      "file": "tags/中国公民.json"
+    },
+    {
       "tag": "关税",
       "count": 11,
       "file": "tags/关税.json"
+    },
+    {
+      "tag": "卫星发射",
+      "count": 11,
+      "file": "tags/卫星发射.json"
+    },
+    {
+      "tag": "存储芯片",
+      "count": 11,
+      "file": "tags/存储芯片.json"
     },
     {
       "tag": "巴基斯坦",
@@ -597,9 +632,9 @@
       "file": "tags/巴基斯坦.json"
     },
     {
-      "tag": "开源模型",
+      "tag": "巴西",
       "count": 11,
-      "file": "tags/开源模型.json"
+      "file": "tags/巴西.json"
     },
     {
       "tag": "法国",
@@ -617,24 +652,9 @@
       "file": "tags/神舟飞船.json"
     },
     {
-      "tag": "航天发射",
-      "count": 11,
-      "file": "tags/航天发射.json"
-    },
-    {
-      "tag": "中国公民",
-      "count": 10,
-      "file": "tags/中国公民.json"
-    },
-    {
       "tag": "中美科技",
       "count": 10,
       "file": "tags/中美科技.json"
-    },
-    {
-      "tag": "亚马逊",
-      "count": 10,
-      "file": "tags/亚马逊.json"
     },
     {
       "tag": "刚果金",
@@ -647,14 +667,14 @@
       "file": "tags/加沙.json"
     },
     {
-      "tag": "卫星互联网",
+      "tag": "哥伦比亚",
       "count": 10,
-      "file": "tags/卫星互联网.json"
+      "file": "tags/哥伦比亚.json"
     },
     {
-      "tag": "卫星发射",
+      "tag": "塞尔维亚",
       "count": 10,
-      "file": "tags/卫星发射.json"
+      "file": "tags/塞尔维亚.json"
     },
     {
       "tag": "外交部",
@@ -662,24 +682,24 @@
       "file": "tags/外交部.json"
     },
     {
-      "tag": "存储芯片",
-      "count": 10,
-      "file": "tags/存储芯片.json"
-    },
-    {
       "tag": "工信部",
       "count": 10,
       "file": "tags/工信部.json"
     },
     {
-      "tag": "巴西",
-      "count": 10,
-      "file": "tags/巴西.json"
-    },
-    {
       "tag": "德国",
       "count": 10,
       "file": "tags/德国.json"
+    },
+    {
+      "tag": "油轮",
+      "count": 10,
+      "file": "tags/油轮.json"
+    },
+    {
+      "tag": "泽连斯基",
+      "count": 10,
+      "file": "tags/泽连斯基.json"
     },
     {
       "tag": "涨价",
@@ -697,6 +717,11 @@
       "file": "tags/科技巨头.json"
     },
     {
+      "tag": "上市",
+      "count": 9,
+      "file": "tags/上市.json"
+    },
+    {
       "tag": "中国海警",
       "count": 9,
       "file": "tags/中国海警.json"
@@ -710,6 +735,11 @@
       "tag": "中期选举",
       "count": 9,
       "file": "tags/中期选举.json"
+    },
+    {
+      "tag": "习近平",
+      "count": 9,
+      "file": "tags/习近平.json"
     },
     {
       "tag": "人道主义",
@@ -737,19 +767,24 @@
       "file": "tags/后量子密码.json"
     },
     {
-      "tag": "哥伦比亚",
-      "count": 9,
-      "file": "tags/哥伦比亚.json"
-    },
-    {
       "tag": "国际合作",
       "count": 9,
       "file": "tags/国际合作.json"
     },
     {
+      "tag": "地区安全",
+      "count": 9,
+      "file": "tags/地区安全.json"
+    },
+    {
       "tag": "失联",
       "count": 9,
       "file": "tags/失联.json"
+    },
+    {
+      "tag": "安全生产",
+      "count": 9,
+      "file": "tags/安全生产.json"
     },
     {
       "tag": "恐怖袭击",
@@ -762,6 +797,11 @@
       "file": "tags/投融资.json"
     },
     {
+      "tag": "数据泄露",
+      "count": 9,
+      "file": "tags/数据泄露.json"
+    },
+    {
       "tag": "比特币",
       "count": 9,
       "file": "tags/比特币.json"
@@ -770,11 +810,6 @@
       "tag": "汽车",
       "count": 9,
       "file": "tags/汽车.json"
-    },
-    {
-      "tag": "泽连斯基",
-      "count": 9,
-      "file": "tags/泽连斯基.json"
     },
     {
       "tag": "火灾",
@@ -797,6 +832,16 @@
       "file": "tags/辟谣.json"
     },
     {
+      "tag": "通胀",
+      "count": 9,
+      "file": "tags/通胀.json"
+    },
+    {
+      "tag": "量产",
+      "count": 9,
+      "file": "tags/量产.json"
+    },
+    {
       "tag": "量子计算",
       "count": 9,
       "file": "tags/量子计算.json"
@@ -807,9 +852,9 @@
       "file": "tags/APEC.json"
     },
     {
-      "tag": "上市",
+      "tag": "FSD",
       "count": 8,
-      "file": "tags/上市.json"
+      "file": "tags/FSD.json"
     },
     {
       "tag": "中东冲突",
@@ -817,14 +862,34 @@
       "file": "tags/中东冲突.json"
     },
     {
+      "tag": "也门",
+      "count": 8,
+      "file": "tags/也门.json"
+    },
+    {
       "tag": "云计算",
       "count": 8,
       "file": "tags/云计算.json"
     },
     {
+      "tag": "人事变动",
+      "count": 8,
+      "file": "tags/人事变动.json"
+    },
+    {
       "tag": "公司治理",
       "count": 8,
       "file": "tags/公司治理.json"
+    },
+    {
+      "tag": "内塔尼亚胡",
+      "count": 8,
+      "file": "tags/内塔尼亚胡.json"
+    },
+    {
+      "tag": "加息",
+      "count": 8,
+      "file": "tags/加息.json"
     },
     {
       "tag": "反垄断",
@@ -842,11 +907,6 @@
       "file": "tags/技术突破.json"
     },
     {
-      "tag": "数据泄露",
-      "count": 8,
-      "file": "tags/数据泄露.json"
-    },
-    {
       "tag": "智能家居",
       "count": 8,
       "file": "tags/智能家居.json"
@@ -857,9 +917,9 @@
       "file": "tags/核安全.json"
     },
     {
-      "tag": "油轮",
+      "tag": "海上安全",
       "count": 8,
-      "file": "tags/油轮.json"
+      "file": "tags/海上安全.json"
     },
     {
       "tag": "深圳",
@@ -872,9 +932,19 @@
       "file": "tags/疫情.json"
     },
     {
+      "tag": "网络攻击",
+      "count": 8,
+      "file": "tags/网络攻击.json"
+    },
+    {
       "tag": "美国制裁",
       "count": 8,
       "file": "tags/美国制裁.json"
+    },
+    {
+      "tag": "美国国会",
+      "count": 8,
+      "file": "tags/美国国会.json"
     },
     {
       "tag": "美国政治",
@@ -902,16 +972,6 @@
       "file": "tags/载人航天.json"
     },
     {
-      "tag": "通胀",
-      "count": 8,
-      "file": "tags/通胀.json"
-    },
-    {
-      "tag": "量产",
-      "count": 8,
-      "file": "tags/量产.json"
-    },
-    {
       "tag": "黄岩岛",
       "count": 8,
       "file": "tags/黄岩岛.json"
@@ -922,14 +982,14 @@
       "file": "tags/AMD.json"
     },
     {
-      "tag": "FSD",
-      "count": 7,
-      "file": "tags/FSD.json"
-    },
-    {
       "tag": "GPU",
       "count": 7,
       "file": "tags/GPU.json"
+    },
+    {
+      "tag": "Siri",
+      "count": 7,
+      "file": "tags/Siri.json"
     },
     {
       "tag": "中国科技",
@@ -937,19 +997,14 @@
       "file": "tags/中国科技.json"
     },
     {
-      "tag": "也门",
+      "tag": "中日关系",
       "count": 7,
-      "file": "tags/也门.json"
+      "file": "tags/中日关系.json"
     },
     {
       "tag": "京东",
       "count": 7,
       "file": "tags/京东.json"
-    },
-    {
-      "tag": "人事变动",
-      "count": 7,
-      "file": "tags/人事变动.json"
     },
     {
       "tag": "典型案例",
@@ -960,11 +1015,6 @@
       "tag": "冲突",
       "count": 7,
       "file": "tags/冲突.json"
-    },
-    {
-      "tag": "加息",
-      "count": 7,
-      "file": "tags/加息.json"
     },
     {
       "tag": "南海",
@@ -992,11 +1042,6 @@
       "file": "tags/国际安全.json"
     },
     {
-      "tag": "地区安全",
-      "count": 7,
-      "file": "tags/地区安全.json"
-    },
-    {
       "tag": "宇树科技",
       "count": 7,
       "file": "tags/宇树科技.json"
@@ -1007,19 +1052,24 @@
       "file": "tags/安全事件.json"
     },
     {
-      "tag": "安全生产",
-      "count": 7,
-      "file": "tags/安全生产.json"
-    },
-    {
       "tag": "平民伤亡",
       "count": 7,
       "file": "tags/平民伤亡.json"
     },
     {
+      "tag": "微信",
+      "count": 7,
+      "file": "tags/微信.json"
+    },
+    {
       "tag": "操作系统",
       "count": 7,
       "file": "tags/操作系统.json"
+    },
+    {
+      "tag": "智能手机",
+      "count": 7,
+      "file": "tags/智能手机.json"
     },
     {
       "tag": "智谱",
@@ -1047,14 +1097,14 @@
       "file": "tags/法律.json"
     },
     {
-      "tag": "海上安全",
-      "count": 7,
-      "file": "tags/海上安全.json"
-    },
-    {
       "tag": "火箭回收",
       "count": 7,
       "file": "tags/火箭回收.json"
+    },
+    {
+      "tag": "电动汽车",
+      "count": 7,
+      "file": "tags/电动汽车.json"
     },
     {
       "tag": "算力租赁",
@@ -1070,6 +1120,11 @@
       "tag": "英特尔",
       "count": 7,
       "file": "tags/英特尔.json"
+    },
+    {
+      "tag": "行业竞争",
+      "count": 7,
+      "file": "tags/行业竞争.json"
     },
     {
       "tag": "诉讼",
@@ -1092,9 +1147,19 @@
       "file": "tags/贸易摩擦.json"
     },
     {
+      "tag": "金融风险",
+      "count": 7,
+      "file": "tags/金融风险.json"
+    },
+    {
       "tag": "ChatGPT",
       "count": 6,
       "file": "tags/ChatGPT.json"
+    },
+    {
+      "tag": "Cybercab",
+      "count": 6,
+      "file": "tags/Cybercab.json"
     },
     {
       "tag": "Grok",
@@ -1102,9 +1167,14 @@
       "file": "tags/Grok.json"
     },
     {
-      "tag": "Siri",
+      "tag": "Hugging Face",
       "count": 6,
-      "file": "tags/Siri.json"
+      "file": "tags/Hugging Face.json"
+    },
+    {
+      "tag": "NASA",
+      "count": 6,
+      "file": "tags/NASA.json"
     },
     {
       "tag": "万斯",
@@ -1122,11 +1192,6 @@
       "file": "tags/中国空间站.json"
     },
     {
-      "tag": "中日关系",
-      "count": 6,
-      "file": "tags/中日关系.json"
-    },
-    {
       "tag": "中美贸易",
       "count": 6,
       "file": "tags/中美贸易.json"
@@ -1137,19 +1202,34 @@
       "file": "tags/企业AI.json"
     },
     {
+      "tag": "伊拉克",
+      "count": 6,
+      "file": "tags/伊拉克.json"
+    },
+    {
       "tag": "余承东",
       "count": 6,
       "file": "tags/余承东.json"
     },
     {
-      "tag": "内塔尼亚胡",
+      "tag": "停火",
       "count": 6,
-      "file": "tags/内塔尼亚胡.json"
+      "file": "tags/停火.json"
     },
     {
       "tag": "军事对峙",
       "count": 6,
       "file": "tags/军事对峙.json"
+    },
+    {
+      "tag": "军工厂爆炸",
+      "count": 6,
+      "file": "tags/军工厂爆炸.json"
+    },
+    {
+      "tag": "制造业",
+      "count": 6,
+      "file": "tags/制造业.json"
     },
     {
       "tag": "南海争端",
@@ -1172,6 +1252,11 @@
       "file": "tags/台湾问题.json"
     },
     {
+      "tag": "国产大模型",
+      "count": 6,
+      "file": "tags/国产大模型.json"
+    },
+    {
       "tag": "国际冲突",
       "count": 6,
       "file": "tags/国际冲突.json"
@@ -1190,6 +1275,16 @@
       "tag": "基础设施",
       "count": 6,
       "file": "tags/基础设施.json"
+    },
+    {
+      "tag": "太原卫星发射中心",
+      "count": 6,
+      "file": "tags/太原卫星发射中心.json"
+    },
+    {
+      "tag": "密码学",
+      "count": 6,
+      "file": "tags/密码学.json"
     },
     {
       "tag": "尼泊尔",
@@ -1217,19 +1312,19 @@
       "file": "tags/强降雨.json"
     },
     {
-      "tag": "微信",
+      "tag": "折叠屏手机",
       "count": 6,
-      "file": "tags/微信.json"
+      "file": "tags/折叠屏手机.json"
+    },
+    {
+      "tag": "昇腾",
+      "count": 6,
+      "file": "tags/昇腾.json"
     },
     {
       "tag": "星链",
       "count": 6,
       "file": "tags/星链.json"
-    },
-    {
-      "tag": "智能手机",
-      "count": 6,
-      "file": "tags/智能手机.json"
     },
     {
       "tag": "核协议",
@@ -1257,11 +1352,6 @@
       "file": "tags/爆炸.json"
     },
     {
-      "tag": "电动汽车",
-      "count": 6,
-      "file": "tags/电动汽车.json"
-    },
-    {
       "tag": "百度",
       "count": 6,
       "file": "tags/百度.json"
@@ -1287,9 +1377,9 @@
       "file": "tags/经济.json"
     },
     {
-      "tag": "美国国会",
+      "tag": "股价下跌",
       "count": 6,
-      "file": "tags/美国国会.json"
+      "file": "tags/股价下跌.json"
     },
     {
       "tag": "股市",
@@ -1302,19 +1392,19 @@
       "file": "tags/蚂蚁集团.json"
     },
     {
-      "tag": "行业竞争",
+      "tag": "袭击",
       "count": 6,
-      "file": "tags/行业竞争.json"
+      "file": "tags/袭击.json"
+    },
+    {
+      "tag": "资本开支",
+      "count": 6,
+      "file": "tags/资本开支.json"
     },
     {
       "tag": "辞职",
       "count": 6,
       "file": "tags/辞职.json"
-    },
-    {
-      "tag": "金融风险",
-      "count": 6,
-      "file": "tags/金融风险.json"
     },
     {
       "tag": "韩国股市",
@@ -1332,19 +1422,14 @@
       "file": "tags/高铁.json"
     },
     {
-      "tag": "Cybercab",
-      "count": 5,
-      "file": "tags/Cybercab.json"
+      "tag": "鸿蒙",
+      "count": 6,
+      "file": "tags/鸿蒙.json"
     },
     {
-      "tag": "Hugging Face",
+      "tag": "CoreWeave",
       "count": 5,
-      "file": "tags/Hugging Face.json"
-    },
-    {
-      "tag": "NASA",
-      "count": 5,
-      "file": "tags/NASA.json"
+      "file": "tags/CoreWeave.json"
     },
     {
       "tag": "Nscale",
@@ -1372,19 +1457,9 @@
       "file": "tags/尹锡悦.json"
     },
     {
-      "tag": "习近平",
-      "count": 5,
-      "file": "tags/习近平.json"
-    },
-    {
       "tag": "人工智能安全",
       "count": 5,
       "file": "tags/人工智能安全.json"
-    },
-    {
-      "tag": "伊拉克",
-      "count": 5,
-      "file": "tags/伊拉克.json"
     },
     {
       "tag": "停火谈判",
@@ -1412,9 +1487,9 @@
       "file": "tags/净网行动.json"
     },
     {
-      "tag": "制造业",
+      "tag": "千问",
       "count": 5,
-      "file": "tags/制造业.json"
+      "file": "tags/千问.json"
     },
     {
       "tag": "华尔街",
@@ -1457,14 +1532,9 @@
       "file": "tags/外交谈判.json"
     },
     {
-      "tag": "太原卫星发射中心",
+      "tag": "安全事故",
       "count": 5,
-      "file": "tags/太原卫星发射中心.json"
-    },
-    {
-      "tag": "密码学",
-      "count": 5,
-      "file": "tags/密码学.json"
+      "file": "tags/安全事故.json"
     },
     {
       "tag": "导弹袭击",
@@ -1492,6 +1562,11 @@
       "file": "tags/弹道导弹.json"
     },
     {
+      "tag": "抗震救灾",
+      "count": 5,
+      "file": "tags/抗震救灾.json"
+    },
+    {
       "tag": "数据安全",
       "count": 5,
       "file": "tags/数据安全.json"
@@ -1510,6 +1585,11 @@
       "tag": "欧洲安全",
       "count": 5,
       "file": "tags/欧洲安全.json"
+    },
+    {
+      "tag": "比亚迪",
+      "count": 5,
+      "file": "tags/比亚迪.json"
     },
     {
       "tag": "比利时",
@@ -1532,6 +1612,16 @@
       "file": "tags/水利部.json"
     },
     {
+      "tag": "法拉第未来",
+      "count": 5,
+      "file": "tags/法拉第未来.json"
+    },
+    {
+      "tag": "清洁能源",
+      "count": 5,
+      "file": "tags/清洁能源.json"
+    },
+    {
       "tag": "湖南",
       "count": 5,
       "file": "tags/湖南.json"
@@ -1540,6 +1630,11 @@
       "tag": "灾害救援",
       "count": 5,
       "file": "tags/灾害救援.json"
+    },
+    {
+      "tag": "甘肃会宁",
+      "count": 5,
+      "file": "tags/甘肃会宁.json"
     },
     {
       "tag": "甲骨文",
@@ -1557,14 +1652,19 @@
       "file": "tags/真主党.json"
     },
     {
+      "tag": "科威特",
+      "count": 5,
+      "file": "tags/科威特.json"
+    },
+    {
+      "tag": "科技投资",
+      "count": 5,
+      "file": "tags/科技投资.json"
+    },
+    {
       "tag": "紧急状态",
       "count": 5,
       "file": "tags/紧急状态.json"
-    },
-    {
-      "tag": "网络攻击",
-      "count": 5,
-      "file": "tags/网络攻击.json"
     },
     {
       "tag": "罚款",
@@ -1587,11 +1687,6 @@
       "file": "tags/股价.json"
     },
     {
-      "tag": "股价下跌",
-      "count": 5,
-      "file": "tags/股价下跌.json"
-    },
-    {
       "tag": "能源安全",
       "count": 5,
       "file": "tags/能源安全.json"
@@ -1612,9 +1707,9 @@
       "file": "tags/营收.json"
     },
     {
-      "tag": "袭击",
+      "tag": "行政处罚",
       "count": 5,
-      "file": "tags/袭击.json"
+      "file": "tags/行政处罚.json"
     },
     {
       "tag": "裁员",
@@ -1637,9 +1732,14 @@
       "file": "tags/货币政策.json"
     },
     {
-      "tag": "资本开支",
+      "tag": "迈阿密",
       "count": 5,
-      "file": "tags/资本开支.json"
+      "file": "tags/迈阿密.json"
+    },
+    {
+      "tag": "运载火箭",
+      "count": 5,
+      "file": "tags/运载火箭.json"
     },
     {
       "tag": "酒泉卫星发射中心",
@@ -1662,6 +1762,11 @@
       "file": "tags/金融科技.json"
     },
     {
+      "tag": "长征火箭",
+      "count": 5,
+      "file": "tags/长征火箭.json"
+    },
+    {
       "tag": "长鑫存储",
       "count": 5,
       "file": "tags/长鑫存储.json"
@@ -1675,6 +1780,16 @@
       "tag": "阿里",
       "count": 5,
       "file": "tags/阿里.json"
+    },
+    {
+      "tag": "雷军",
+      "count": 5,
+      "file": "tags/雷军.json"
+    },
+    {
+      "tag": "领事保护",
+      "count": 5,
+      "file": "tags/领事保护.json"
     }
   ]
 }
