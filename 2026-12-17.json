@@ -1,5 +1,549 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-16T22:16:20Z",
-  "summary": []
+  "generated_at": "2026-12-17T06:53:11Z",
+  "summary": [
+    {
+      "title": "《机器人产品标识码》国家标准正式发布 机器人将获数字身份",
+      "tags": [
+        "机器人",
+        "国家标准",
+        "产品标识码",
+        "数字身份",
+        "质量追溯"
+      ],
+      "links": [
+        {
+          "link": "https://news.cctv.com/2026/12/17/ARTIKDmLixVVRpOB0VHATyOG261217.shtml",
+          "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+          "origin": "CCTV",
+          "time": 1797476869
+        },
+        {
+          "link": "https://m.ithome.com/html/1043322.htm",
+          "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+          "origin": "IT之家",
+          "time": 1797478009
+        },
+        {
+          "link": "https://www.news.cn/fortune/20261217/ff6a2b5df65d4717b31628dbff435f1b/c.html",
+          "title": "《机器人产品标识码》国家标准正式发布",
+          "origin": "新华网",
+          "time": 1797436800
+        },
+        {
+          "link": "http://www.chinanews.com//cj/2026/12-17/10750193.shtml",
+          "title": "《机器人产品标识码》国家标准正式发布",
+          "origin": "中新网",
+          "time": 1797476940
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-17/10750191.shtml",
+          "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+          "origin": "中新网",
+          "time": 1797476700
+        },
+        {
+          "link": "https://www.tmtpost.com/nictation/8244196.html",
+          "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+          "origin": "钛媒体",
+          "time": 1797477000
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4USlA6Jsu65",
+          "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+          "origin": "环球网",
+          "time": 1797480427
+        }
+      ],
+      "summary": "记者12月17日了解到，市场监管总局批准发布《机器人产品标识码》国家标准，将于2027年2月1日起实施。标准针对机器人产品类型多样、技术形态差异大、应用领域交叉带来的质量追溯与安全监管挑战，明确了标识码编制原则，规定了编码规则、标识方式和标识位置等要求。标识码采用20位字符编码，包括5位制造商识别代码、7位产品说明代码、6位产品顺序号代码，以及由扩展位和校验码构成的2位其他字段；标识载体至少包括数字存储标识、供人识读标识、机器识读标识三种形式。标准要求机器人本体设置标识，外包装和产品随机文件同步标注。实施后将通过“一机一码”赋予机器人数字身份，实现个体精准识别、产品信息可查、质量责任可溯，助力机器人产业健康有序发展。"
+    },
+    {
+      "title": "国家太空领域两个中心挂牌运行",
+      "tags": [
+        "太空安全",
+        "空间目标监视",
+        "航天合作",
+        "外空治理"
+      ],
+      "links": [
+        {
+          "link": "https://news.cctv.com/2026/12/17/ARTIBeVqYqHWhRcwbWb9SZOb261217.shtml",
+          "title": "国家太空领域两个中心挂牌运行",
+          "origin": "CCTV",
+          "time": 1797473673
+        },
+        {
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/17/content_631465.html",
+          "title": "国家太空领域两个中心挂牌运行",
+          "origin": "科技日报",
+          "time": 1797474411
+        },
+        {
+          "link": "https://news.ifeng.com/c/8yvNSfMvSN9",
+          "title": "国家太空领域两个中心挂牌运行",
+          "origin": "凤凰网",
+          "time": 1797472800
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-17/10750213.shtml",
+          "title": "中国国家太空领域两个中心挂牌运行",
+          "origin": "中新网",
+          "time": 1797482940
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-17/10750200.shtml",
+          "title": "国家太空领域两个中心挂牌运行",
+          "origin": "中新网",
+          "time": 1797477240
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4USgkkr5v1S",
+          "title": "国家太空领域两个中心挂牌运行",
+          "origin": "环球网",
+          "time": 1797473023
+        }
+      ],
+      "summary": "近日，国家太空安全应急处置控制中心和国家空间目标监视中心正式挂牌运行。国家太空安全应急处置控制中心主要负责我国航天器太空活动安全监管和太空安全事件协调处置等工作；国家空间目标监视中心主要负责空间目标监视有关工作。下一步，两中心将秉持在外空领域推动构建人类命运共同体的理念，同各国开展航天交流与合作，提高外空危机管控和综合治理效能，统筹航天器频轨资源规划布局，强化空间态势感知资源融合，为和平探索和利用外层空间贡献中国力量。我国此前已同20余个主要航天国家以及国际空间组织机构建立航天器避碰协调联络渠道，协同外方顺利开展200余次避碰协调工作。"
+    },
+    {
+      "title": "马斯克否认SpaceX与博通合作研发AI芯片",
+      "tags": [
+        "马斯克",
+        "SpaceX",
+        "博通",
+        "AI芯片",
+        "辟谣"
+      ],
+      "links": [
+        {
+          "link": "https://www.tmtpost.com/nictation/8244170.html",
+          "title": "马斯克否认SpaceX与博通合作研发AI芯片：称报道不属实",
+          "origin": "钛媒体",
+          "time": 1797476040
+        },
+        {
+          "link": "https://news.futunn.com/flash/1007611075/musk-denied-reports-that-spacex-is-collaborating-with-broadcom-to",
+          "title": "马斯克否认SpaceX与博通合作研发AI芯片的报道",
+          "origin": "富途牛牛",
+          "time": 1797475440
+        },
+        {
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemcrr1589254.shtml",
+          "title": "马斯克否认SpaceX与博通合作研发AI芯片的报道",
+          "origin": "新浪新闻",
+          "time": 1797475204
+        },
+        {
+          "link": "https://www.yicai.com/news/103494654.html",
+          "title": "SpaceX与博通合作开发AI芯片？马斯克回应",
+          "origin": "第一财经",
+          "time": 1797480331
+        }
+      ],
+      "summary": "12月17日，马斯克在X平台上回应相关帖文，否认了SpaceX正与博通合作开发自研AI芯片的报道，称该消息“不属实”。此前有报道援引知情人士称，SpaceX计划与博通合作开发用于地面数据中心的AI芯片，以降低对英伟达的依赖，最早2028年年中投产，但项目仍处早期，可投产的芯片设计可能推迟至2029年完成。博通CEO陈福阳曾在2025年12月财报电话会上披露获得一名未具名客户价值10亿美元的定制芯片订单， analysts猜测该客户可能指向SpaceX旗下xAI。目前SpaceX仍依赖外部芯片供应，英伟达是其核心技术合作伙伴。"
+    },
+    {
+      "title": "腾讯混元发布Hy Image3.5专业图像生成模型",
+      "tags": [
+        "腾讯混元",
+        "图像生成",
+        "Hy Image3.5",
+        "AI模型"
+      ],
+      "links": [
+        {
+          "link": "https://m.ithome.com/html/1043296.htm",
+          "title": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
+          "origin": "IT之家",
+          "time": 1797476800
+        },
+        {
+          "link": "https://finance.sina.com.cn/tob/2026-12-17/doc-inkemcrs6570644.shtml",
+          "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+          "origin": "新浪新闻",
+          "time": 1797479701
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1174/1174045.htm",
+          "title": "腾讯发布Hy Image3.5图像生成模型，支持智能体创作、2K图",
+          "origin": "快科技",
+          "time": 1797477780
+        },
+        {
+          "link": "https://www.tmtpost.com/nictation/8244177.html",
+          "title": "腾讯混元发布新一代图像模型Hy Image3.5",
+          "origin": "钛媒体",
+          "time": 1797476160
+        }
+      ],
+      "summary": "腾讯混元于12月17日发布专业图像生成模型Hy Image3.5，定位支持Agentic创作。该模型支持文生图和图生图，单次最多上传5张图作参考，最高2K分辨率，支持基于历史上下文的连续创作与编辑，新增透明生成、组图生成、视觉指代三项能力。腾讯内部盲测显示其综合能力较上一代preview提升超30%。模型已上线元宝、WorkBuddy、Miora、腾讯妙思、ima等多款AI应用，API同步上线腾讯云，2K图像输出定价0.20元/张。官方称其整体效果处于国内第一梯队，与Seedream 5.5持平，与海外顶尖模型仍有差距。"
+    },
+    {
+      "title": "Anthropic洽谈约170亿美元债务融资用于采购英伟达芯片",
+      "tags": [
+        "Anthropic",
+        "英伟达",
+        "债务融资",
+        "AI芯片",
+        "算力基础设施"
+      ],
+      "links": [
+        {
+          "link": "https://news.futunn.com/post/1007579828/first-deal-of-a-500-billion-partnership-anthropic-reportedly-negotiating",
+          "title": "5000亿合作首笔？Anthropic据称洽谈170亿美元债务融资购买英伟达芯片",
+          "origin": "富途牛牛",
+          "time": 1797453600
+        },
+        {
+          "link": "https://wallstreetcn.com/articles/3788281",
+          "title": "5000亿合作首笔？Anthropic据称洽谈170亿美元债务融资购买英伟达芯片",
+          "origin": "华尔街见闻",
+          "time": 1797449027
+        },
+        {
+          "link": "https://m.ithome.com/html/1043211.htm",
+          "title": "消息称 Anthropic 洽谈筹资约 170 亿美元，用于采购英伟达芯片",
+          "origin": "IT之家",
+          "time": 1797467719
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yubRU5oTUp",
+          "title": "Anthropic借170亿美元，专买英伟达芯片",
+          "origin": "凤凰科技",
+          "time": 1797475729
+        }
+      ],
+      "summary": "据报道，Anthropic正与高盛、阿波罗和黑石洽谈约170亿美元债务融资，用于购买英伟达芯片，若落地将成为英伟达今年与六家大型资产管理机构达成的5000亿美元AI基础设施融资合作框架下的首笔交易。该框架下英伟达提供剩余价值支持协议，为每笔交易提供最高25%担保。此前Anthropic已通过博通担保机制与阿波罗、黑石达成芯片融资安排，并于10月获得美国银行、黑石、花旗和摩根士丹利630亿美元融资用于购买博通芯片及网络设备。此次融资洽谈发生在Anthropic上市后数周，英伟达曾参与其上市私募配售并认购约100亿美元股份。Anthropic上市文件披露未来承诺支出约8954亿美元，绝大部分用于计算和AI基础设施。各方均拒绝置评，交易最终规模与结构仍存在不确定性。"
+    },
+    {
+      "title": "OpenAI被曝最快明年春季上市，估值达1.25万亿美元",
+      "tags": [
+        "OpenAI",
+        "IPO",
+        "上市",
+        "估值",
+        "科技"
+      ],
+      "links": [
+        {
+          "link": "https://news.mydrivers.com/1/1173/1173985.htm",
+          "title": "OpenAI被曝最快明年2月底启动IPO，目标估值超万亿美元",
+          "origin": "快科技",
+          "time": 1797466500
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yv8bNA5pMA",
+          "title": "OpenAI被曝最快明年春季上市，估值已达1.25万亿美元",
+          "origin": "凤凰科技",
+          "time": 1797462471
+        },
+        {
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxiy0939154.shtml",
+          "title": "OpenAI高管据悉讨论明年春季IPO可能性",
+          "origin": "新浪新闻",
+          "time": 1797464659
+        }
+      ],
+      "summary": "据知情人士透露，OpenAI高管已讨论最早于2027年2月下旬提交IPO申请文件，为春季上市做准备，具体时间表仍存变数，可能随宏观经济和股市状况调整。OpenAI今年6月曾秘密提交上市申请，但夏季暂缓计划，竞争对手Anthropic已完成上市。公司正寻求以1.25万亿美元估值完成200亿美元融资，若上市将成为又一家万亿美元级科技巨头IPO。OpenAI预计2026年营收达350亿美元，同时现金消耗达450亿美元。公司近期调整重心，更重视企业服务，总裁布罗克曼称应以“经时间折现的收入”而非用户增长为核心指标。"
+    },
+    {
+      "title": "美国司法部旧系统遭AI辅助网络攻击，微软IIS漏洞波及全球56国",
+      "tags": [
+        "AI网络攻击",
+        "微软IIS漏洞",
+        "美国司法部",
+        "网络安全"
+      ],
+      "links": [
+        {
+          "link": "https://tech.ifeng.com/c/8yv8xoF3X5V",
+          "title": "美国司法部遭AI辅助黑客攻击，同类攻击已波及全球56个国家",
+          "origin": "凤凰科技",
+          "time": 1797461087
+        },
+        {
+          "link": "https://news.futunn.com/post/1007581355/report-us-department-of-justice-hit-by-ai-powered-cyberattack",
+          "title": "报道：美国司法部遭AI网络攻击，微软IIS漏洞波及全球56国",
+          "origin": "富途牛牛",
+          "time": 1797453900
+        },
+        {
+          "link": "https://wallstreetcn.com/articles/3788282",
+          "title": "报道：美国司法部遭AI网络攻击，微软IIS漏洞波及全球56国",
+          "origin": "华尔街见闻",
+          "time": 1797451086
+        }
+      ],
+      "summary": "美国司法部证实一套正在退役的旧系统遭到网络攻击并被下线，该系统据称用于紧急情况下向联邦工作人员发送通知。此次入侵是近期利用AI技术针对微软软件漏洞发起的一系列攻击的一部分。以色列网络安全公司Gambit Security发现，攻击者涉嫌窃取联邦执法人员的电话号码及短信记录，入侵被发现是因黑客意外将攻击日志暴露在互联网上。攻击者使用名为Artex的AI智能体框架，借助多个AI模型辅助完成目标筛选、漏洞分析和网络攻击。攻击利用的是12月9日披露的微软IIS组件漏洞NemesIIS，该漏洞最初也是借助OpenAI模型发现的。微软12月11日证实已观察到攻击者利用Artex等AI框架发起攻击，并指出AI显著提升了攻击速度和规模。SOCRadar调查显示，同一漏洞相关的另一轮AI辅助攻击已攻破全球56个国家的532台服务器，侵入23家机构内部网络，约80家美国政府机构受到波及。FBI已于12月5日发布安全警告。"
+    },
+    {
+      "title": "苹果大幅收缩Vision Pro业务 重心转向智能眼镜",
+      "tags": [
+        "Vision Pro",
+        "苹果",
+        "智能眼镜",
+        "业务收缩"
+      ],
+      "links": [
+        {
+          "link": "https://m.ithome.com/html/1043201.htm",
+          "title": "消息称苹果大幅收缩 Vision Pro 业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
+          "origin": "IT之家",
+          "time": 1797464959
+        },
+        {
+          "link": "https://finance.sina.com.cn/stock/t/2026-12-17/doc-inkekxiy0956167.shtml",
+          "title": "消息称苹果大幅收缩Vision Pro业务：门店库存紧张，开发团队裁员，重心转向智能眼镜",
+          "origin": "新浪新闻",
+          "time": 1797466060
+        },
+        {
+          "link": "https://wallstreetcn.com/articles/3788299",
+          "title": "从\"下一个iPhone\"到\"感觉像死产品\"：苹果Vision Pro黯然退场",
+          "origin": "华尔街见闻",
+          "time": 1797467646
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1173/1173982.htm",
+          "title": "Vision Pro遇冷，苹果大幅压缩销售规模 研发营销踩刹车",
+          "origin": "快科技",
+          "time": 1797465600
+        }
+      ],
+      "summary": "彭博社报道称，苹果正大幅缩减Vision Pro头显的销售与研发规模。美国269家零售门店中仅3家仍支持线上下单到店自提，且提货要等到2027年2月，部分门店数月未补货，单店月均销量不足几台。苹果已裁撤Vision Pro软件团队相当一部分人员，取消AI生成3D物体应用、自研游戏等多个项目，缩减营销、沉浸式视频及企业教育投入，并将工程师调往智能眼镜和Siri等优先级更高的业务。零售员工称该产品“感觉像被放弃”，展示桌已改放智能家居中枢。苹果仍将为现有用户更新visionOS并继续与开发者合作，但重心已转向最早2027年6月发布、不带AR显示功能的智能眼镜，以与Meta和谷歌竞争。"
+    },
+    {
+      "title": "以军误击叙南部联合国设施致维和人员伤亡 联合国与叙利亚发声",
+      "tags": [
+        "以军误击",
+        "联合国维和",
+        "叙利亚",
+        "国际谴责"
+      ],
+      "links": [
+        {
+          "link": "https://news.cctv.com/2026/12/17/ARTIIDgGdk9TpAhmAdBSJSbJ261217.shtml",
+          "title": "以军误击致在叙维和人员伤亡 联合国发声、叙利亚谴责",
+          "origin": "CCTV",
+          "time": 1797460420
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/17/ARTIsBuyDYv1IZ0Fm0QiIWYC261216.shtml",
+          "title": "以军误击叙利亚南部联合国设施 造成维和人员伤亡",
+          "origin": "CCTV",
+          "time": 1797438427
+        },
+        {
+          "link": "https://www.news.cn/world/20261217/17623058c0fb4b14af481485f3f4abff/c.html",
+          "title": "以军称炮弹偏离目标致联合国维和人员伤亡",
+          "origin": "新华网",
+          "time": 1797436800
+        },
+        {
+          "link": "https://news.ifeng.com/c/8yvBgccbXj0",
+          "title": "以军误击致在叙维和人员伤亡，联合国发声",
+          "origin": "凤凰网",
+          "time": 1797459540
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4USdORBiZuV",
+          "title": "以军袭击叙南部致4名联合国维和人员死亡",
+          "origin": "环球网",
+          "time": 1797467381
+        },
+        {
+          "link": "https://www.news.cn/world/20261217/3cfa2598a971469abeb6d1225b42a7bd/c.html",
+          "title": "以色列军队袭击叙南部致4名维和人员死亡",
+          "origin": "新华网",
+          "time": 1797436800
+        },
+        {
+          "link": "https://original.ifeng.com/c/8yvQd212dOa",
+          "title": "以军误击致联合国维和人员死亡",
+          "origin": "凤凰网",
+          "time": 1797471240
+        }
+      ],
+      "summary": "当地时间12月16日，以军在叙利亚南部靠近戈兰高地的军事行动中，一枚炮弹误击联合国脱离接触观察员部队设施，造成维和人员伤亡。以方称初步调查显示炮弹因装填发射药量失误偏离目标，以军及总理办公室均表示“深表遗憾”并成立调查委员会。联合国秘书长古特雷斯表示深切悲痛，联合国总部称已获悉事件。叙利亚过渡政府外交部强烈谴责以军袭击，称其公然违反国际法，呼吁国际社会制止以方侵犯行为并要求以军撤出所占叙利亚领土。"
+    },
+    {
+      "title": "白宫《超级智能协议》拟扩容 特朗普称亚马逊微软获准签署",
+      "tags": [
+        "超级智能协议",
+        "亚马逊",
+        "微软",
+        "白宫",
+        "人工智能监管"
+      ],
+      "links": [
+        {
+          "link": "https://news.futunn.com/post/1007615363/white-house-plans-to-expand-superintelligence-agreement-trump-says-amazon",
+          "title": "白宫《超级智能协议》拟扩容，特朗普称亚马逊、微软获准签署",
+          "origin": "富途牛牛",
+          "time": 1797483029
+        },
+        {
+          "link": "https://wallstreetcn.com/articles/3788309",
+          "title": "白宫《超级智能协议》拟扩容，特朗普称亚马逊、微软获准签署",
+          "origin": "华尔街见闻",
+          "time": 1797476090
+        },
+        {
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekxit1544342.shtml",
+          "title": "特朗普：亚马逊和微软签署白宫人工智能协议",
+          "origin": "新浪新闻",
+          "time": 1797465269
+        }
+      ],
+      "summary": "特朗普宣布已同意亚马逊和微软签署白宫《超级智能协议》，正式签署程序尚未完成，此次批准不涉及新增监管条款或商业订单。该协议于今年9月由特朗普与Anthropic、谷歌、Meta、英伟达、OpenAI和SpaceX六家企业共同签署，被定性为具有道德约束力而非法律约束力，核心目标是确保美国在人工智能领域保持全球领先并保障民众安全。亚马逊方面表示支持，称协议强调的内部控制、独立评估及监督机制与公司现有做法契合；微软未立即回应。亚马逊和微软作为全球最大两家云计算服务商此前缺席，此次加入填补了云基础设施层面的空白。协议要求签署方建立四层内部管控措施，并与外部审计或评估方合作进行独立评估，在模型训练和部署阶段监测网络安全、生物安全及化学威胁等领域的能力与运行状态。特朗普还表示许多其他公司和国家对加入表达了意愿，暗示协议未来可能进一步扩容。"
+    },
+    {
+      "title": "SpaceX放宽马斯克限售限制以资助特朗普账户",
+      "tags": [
+        "SpaceX",
+        "马斯克",
+        "特朗普账户",
+        "股票捐赠"
+      ],
+      "links": [
+        {
+          "link": "https://news.futunn.com/flash/1007619956/spacex-announced-an-exemption-allowing-musk-to-donate-class-a",
+          "title": "SpaceX宣布豁免马斯克将A类股捐赠至特朗普账户锁定限制",
+          "origin": "富途牛牛",
+          "time": 1797481469
+        },
+        {
+          "link": "https://www.tmtpost.com/nictation/8244329.html",
+          "title": "SpaceX：豁免向特朗普账户提供股票的锁定期限制",
+          "origin": "钛媒体",
+          "time": 1797481740
+        },
+        {
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemixp1564828.shtml",
+          "title": "SpaceX放宽马斯克限售便其资助特朗普账户",
+          "origin": "新浪新闻",
+          "time": 1797482255
+        }
+      ],
+      "summary": "SpaceX宣布放宽对马斯克所持A类股的锁定期限制，以便其捐赠股票资助“特朗普账户”。该账户是面向18岁以下美国儿童的税收优惠投资账户，每名符合条件的、在2026年底前出生于美国的儿童可获赠一股。高盛正在协助处理相关限售豁免事宜。"
+    },
+    {
+      "title": "塞尔维亚军工厂爆炸事故明火已扑灭",
+      "tags": [
+        "塞尔维亚",
+        "军工厂爆炸",
+        "事故调查"
+      ],
+      "links": [
+        {
+          "link": "https://original.ifeng.com/c/8yvTvRCSC0P",
+          "title": "塞尔维亚军工厂厂长：爆炸或是蓄意破坏，曾拒绝与乌有关交易",
+          "origin": "凤凰网",
+          "time": 1797478980
+        },
+        {
+          "link": "https://www.jiemian.com/article/15456568.html",
+          "title": "塞尔维亚军工厂大火被扑灭，事故已造成14人遇难",
+          "origin": "界面新闻",
+          "time": 1797483930
+        },
+        {
+          "link": "https://www.news.cn/world/20261217/1a61f87ed0f44d6bbf7f1b72a1ee64ce/c.html",
+          "title": "塞尔维亚爆炸军工厂明火已被扑灭",
+          "origin": "新华网",
+          "time": 1797436800
+        },
+        {
+          "link": "http://www.chinanews.com//shipin/2026/12-17/news1078159.shtml",
+          "title": "塞尔维亚爆炸军工厂明火已被扑灭",
+          "origin": "中新网",
+          "time": 1797473940
+        },
+        {
+          "link": "http://www.chinanews.com//gj/2026/12-17/10750074.shtml",
+          "title": "塞尔维亚军工厂大火已被扑灭",
+          "origin": "中新网",
+          "time": 1797459660
+        }
+      ],
+      "summary": "塞尔维亚巴里奇地区“第一火花”军工厂12日凌晨发生爆炸，造成14人遇难、1700余人受伤。紧急情况部门已将火灾扑灭，救援人员仍在监测现场以防复燃并搜查被困人员。厂长比奥查宁表示，事发前该厂曾拒绝一项与乌克兰相关的炸药交易，认为事件可能存在蓄意破坏，排除了操作不当导致爆炸的可能性。国防部长称调查人员正考虑蓄意破坏、人为失误及技术故障等多种可能。目前爆炸具体原因尚未确定，调查人员未指出任何外国政府与此事有关。"
+    },
+    {
+      "title": "习近平结束出席二十国集团领导人第二十一次峰会返回北京",
+      "tags": [
+        "习近平",
+        "二十国集团峰会",
+        "返回北京"
+      ],
+      "links": [
+        {
+          "link": "https://news.cctv.com/2026/12/17/ARTIwpWtaI2Co8mKe6txD4fW261217.shtml",
+          "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+          "origin": "CCTV",
+          "time": 1797442828
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/17/ARTIkfo11RK2XZFsQjGosakR261217.shtml",
+          "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+          "origin": "CCTV",
+          "time": 1797438531
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-17/10750062.shtml",
+          "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+          "origin": "中新网",
+          "time": 1797438540
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-17/10750064.shtml",
+          "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+          "origin": "中新网",
+          "time": 1797438120
+        },
+        {
+          "link": "https://www.wenweipo.com/a/202612/16/AP6b22ac73e4b028ec01985f66.html",
+          "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+          "origin": "文汇网",
+          "time": 1797437133
+        }
+      ],
+      "summary": "当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。前往机场途中，华侨华人和留学生代表挥舞中美两国国旗，热烈祝贺习近平主席出席峰会圆满成功。"
+    },
+    {
+      "title": "泽连斯基拒绝赴莫斯科谈判，提出多个替代会晤地点",
+      "tags": [
+        "泽连斯基",
+        "俄乌谈判",
+        "会晤地点",
+        "国际时事"
+      ],
+      "links": [
+        {
+          "link": "https://news.ifeng.com/c/8yulhFR8mDE",
+          "title": "泽连斯基拒绝前往莫斯科谈判，提出多个替代会晤地点",
+          "origin": "凤凰网",
+          "time": 1797441540
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/17/ARTIsfIjRzPBmVPyON5xeZ8J261217.shtml",
+          "title": "泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点",
+          "origin": "CCTV",
+          "time": 1797460263
+        },
+        {
+          "link": "https://www.jiemian.com/article/15456243.html",
+          "title": "无法保证自身安全，泽连斯基拒绝赴莫斯科谈判",
+          "origin": "界面新闻",
+          "time": 1797467433
+        },
+        {
+          "link": "https://original.ifeng.com/c/8yvLyL1HeZM",
+          "title": "泽连斯基拒绝前往莫斯科谈判：等同于投降",
+          "origin": "凤凰网",
+          "time": 1797472080
+        }
+      ],
+      "summary": "当地时间12月16日，乌克兰总统泽连斯基在接受法国方面采访时，拒绝了俄罗斯总统普京提出的前往莫斯科举行谈判的邀请。泽连斯基表示，俄罗斯、乌克兰和白俄罗斯均不适合作为双方会晤的地点，并认为邀请普京前往基辅谈判同样不现实，乌方无法保证其安全。他提出，双方可选择瑞士、沙特阿拉伯、阿联酋、卡塔尔、土耳其等国举行会晤，法国和美国也可作为会晤地点。泽连斯基还呼吁举行三方会晤，并邀请欧洲方面参与，以明确究竟谁愿意结束冲突。此前，普京再次邀请泽连斯基前往莫斯科举行谈判，并表示俄方将保障其安全。"
+    }
+  ]
 }
