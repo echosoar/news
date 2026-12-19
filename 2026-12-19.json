@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T01:51:56Z",
+  "summary": [
+    {
+      "title": "谷歌发布Gemini Helium模型：输出Token减少超40%，编程速度翻倍",
+      "tags": [
+        "谷歌",
+        "Gemini Helium",
+        "AI模型",
+        "编程成本",
+        "Token优化"
+      ],
+      "links": [
+        {
+          "link": "https://news.futunn.com/post/1007823310/google-releases-new-model-gemini-helium-claiming-up-to-30",
+          "title": "谷歌发布新模型Gemini Helium 宣称部分编程成本最高可降三成",
+          "origin": "富途牛牛",
+          "time": 1797626580
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yyUqISBLhd",
+          "title": "上线仅36天就被替代，谷歌发布Gemini Helium，模型命名去掉4",
+          "origin": "凤凰科技",
+          "time": 1797635901
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1174/1174539.htm",
+          "title": "谷歌发布Gemini Helium：输出Token减少超40% 编程速度翻倍",
+          "origin": "快科技",
+          "time": 1797635460
+        },
+        {
+          "link": "https://www.huxiu.com/article/4914796.html",
+          "title": "Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线",
+          "origin": "虎嗅",
+          "time": 1797633112
+        },
+        {
+          "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkeqqiz1200285.shtml",
+          "title": "谷歌推出Gemini Helium AI模型，可降低编程成本",
+          "origin": "新浪新闻",
+          "time": 1797611078
+        }
+      ],
+      "summary": "谷歌发布AI模型Gemini Helium，定价与上一代Hydrogen相同（输入每百万token 1.5美元、输出每百万token 7.5美元），但通过减少40%以上输出token达到同等智能水平，部分编程任务成本可降20%~30%，编程交互速度最高提升至两倍。该模型定位为“主力模型”，可并行处理修复漏洞、审查代码等任务，并减少对代码的不必要修改。Helium将逐步向开发者、企业及个人用户开放，免费用户也有机会使用。谷歌近期密集发布AI产品，并在OpenRouter单日消费额上首次超越Anthropic。"
+    },
+    {
+      "title": "我国成功发射遥感五十号05星",
+      "tags": [
+        "遥感五十号05星",
+        "长征六号改",
+        "太原卫星发射中心",
+        "卫星发射"
+      ],
+      "links": [
+        {
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/19/content_632731.html",
+          "title": "我国成功发射遥感五十号05星",
+          "origin": "科技日报",
+          "time": 1797640669
+        },
+        {
+          "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1233169&sid=21",
+          "title": "我国成功发射遥感五十号05星",
+          "origin": "上观",
+          "time": 1797641071
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-19/10751444.shtml",
+          "title": "我国成功发射遥感五十号05星",
+          "origin": "中新网",
+          "time": 1797617220
+        },
+        {
+          "link": "https://www.news.cn/tech/20261219/6eb95e68df7d48bd8c4230d1416ef3ad/c.html",
+          "title": "我国成功发射遥感五十号05星",
+          "origin": "新华网",
+          "time": 1797609600
+        }
+      ],
+      "summary": "12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。该卫星主要用于国土普查、农作物估产和防灾减灾等领域。此次任务是长征系列运载火箭的第687次飞行。"
+    },
+    {
+      "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+      "tags": [
+        "尊界V800",
+        "制动踏板",
+        "支架断裂",
+        "调查通报",
+        "江淮汽车"
+      ],
+      "links": [
+        {
+          "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1233174&sid=21",
+          "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+          "origin": "上观",
+          "time": 1797642105
+        },
+        {
+          "link": "http://www.chinanews.com//sh/2026/12-19/10751469.shtml",
+          "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+          "origin": "中新网",
+          "time": 1797642000
+        },
+        {
+          "link": "https://wallstreetcn.com/articles/3788482",
+          "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+          "origin": "华尔街见闻",
+          "time": 1797641997
+        },
+        {
+          "link": "https://m.ithome.com/html/1044376.htm",
+          "title": "尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布",
+          "origin": "IT之家",
+          "time": 1797642081
+        },
+        {
+          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8912393.shtml",
+          "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+          "origin": "新浪新闻",
+          "time": 1797642276
+        }
+      ],
+      "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题的调查情况。结果显示，断裂发生于销轴孔处，主要原因是尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。"
+    }
+  ]
+}
