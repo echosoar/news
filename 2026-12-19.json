@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T01:51:56Z",
+  "generated_at": "2026-12-19T05:35:59Z",
   "summary": [
     {
       "title": "谷歌发布Gemini Helium模型：输出Token减少超40%，编程速度翻倍",
@@ -77,6 +77,18 @@
           "title": "我国成功发射遥感五十号05星",
           "origin": "新华网",
           "time": 1797609600
+        },
+        {
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/19/content_632739.html",
+          "title": "我国成功发射遥感五十号05星",
+          "origin": "科技日报",
+          "time": 1797642373
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-19/10751478.shtml",
+          "title": "中国成功发射遥感五十号05星",
+          "origin": "中新网",
+          "time": 1797644280
         }
       ],
       "summary": "12月19日1时12分，我国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。该卫星主要用于国土普查、农作物估产和防灾减灾等领域。此次任务是长征系列运载火箭的第687次飞行。"
@@ -120,9 +132,420 @@
           "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
           "origin": "新浪新闻",
           "time": 1797642276
+        },
+        {
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/19/content_632881.html",
+          "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+          "origin": "科技日报",
+          "time": 1797649048
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/19/ARTIXpofsCgFdcr4uiVQ6xTZ261219.shtml",
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+          "origin": "CCTV",
+          "time": 1797645245
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/19/ARTIzWsr8O1bE1fQAdCKgboM261219.shtml",
+          "title": "三部门联合调查组发布尊界V800事件调查结果",
+          "origin": "CCTV",
+          "time": 1797642497
+        },
+        {
+          "link": "https://politics.gmw.cn/2026-12/19/content_39161730.htm",
+          "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+          "origin": "光明网",
+          "time": 1797656144
+        },
+        {
+          "link": "https://politics.gmw.cn/2026-12/19/content_39161726.htm",
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+          "origin": "光明网",
+          "time": 1797656144
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1174/1174576.htm",
+          "title": "江淮汽车：召回尊界对公司当期经营业绩不产生重大影响",
+          "origin": "快科技",
+          "time": 1797651540
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1174/1174564.htm",
+          "title": "尊界V800事件调查结果发布，官方：进一步规范汽车网络测评",
+          "origin": "快科技",
+          "time": 1797644820
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1174/1174561.htm",
+          "title": "尊界V800调查结果发布：刹车结构强度设计问题 质量没毛病",
+          "origin": "快科技",
+          "time": 1797643800
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1174/1174555.htm",
+          "title": "官方通报尊界V800刹车踏板断裂：强度设计存在问题 召回",
+          "origin": "快科技",
+          "time": 1797642240
+        },
+        {
+          "link": "http://www.chinanews.com//cj/2026/12-19/10751500.shtml",
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+          "origin": "中新网",
+          "time": 1797649320
+        },
+        {
+          "link": "http://www.chinanews.com//cj/2026/12-19/10751474.shtml",
+          "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+          "origin": "中新网",
+          "time": 1797643620
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-19/10751473.shtml",
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+          "origin": "中新网",
+          "time": 1797643080
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yydgr6i2Yh",
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+          "origin": "凤凰科技",
+          "time": 1797643264
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yylaUv2ZWE",
+          "title": "江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响",
+          "origin": "凤凰科技",
+          "time": 1797649128
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yxWpcp7RVl",
+          "title": "央视披露尊界V800事件调查细节",
+          "origin": "凤凰科技",
+          "time": 1797647879
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yyhHC6dItq",
+          "title": "尊界汽车发布召回补偿方案",
+          "origin": "凤凰科技",
+          "time": 1797645976
+        },
+        {
+          "link": "https://news.ifeng.com/c/8yyfMzlSFDH",
+          "title": "尊界汽车发布召回补偿方案",
+          "origin": "凤凰网",
+          "time": 1797645780
+        },
+        {
+          "link": "https://news.ifeng.com/c/8yyduL3fgWY",
+          "title": "江淮汽车召回部分尊界汽车",
+          "origin": "凤凰网",
+          "time": 1797643020
+        },
+        {
+          "link": "https://www.news.cn/fortune/20261219/7ac0ffce2f454eaa8f51380fd77a74c8/c.html",
+          "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+          "origin": "新华网",
+          "time": 1797609600
+        },
+        {
+          "link": "https://m.ithome.com/html/1044406.htm",
+          "title": "江淮汽车：经初步评估，召回尊界车辆对公司当期经营业绩不产生重大影响",
+          "origin": "IT之家",
+          "time": 1797649663
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1797643379129775.html",
+          "title": "尊界V800事件调查细节披露",
+          "origin": "新京报",
+          "time": 1797643724
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1797634746129738.html",
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+          "origin": "新京报",
+          "time": 1797643072
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1797640237129756.html",
+          "title": "三部门联合调查组发布尊界V800事件调查结果",
+          "origin": "新京报",
+          "time": 1797642064
+        },
+        {
+          "link": "https://www.caixin.com/2026-12-19/102516983.html",
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+          "origin": "财新",
+          "time": 1797645766000
+        },
+        {
+          "link": "https://www.stcn.com/article/detail/4388208.html",
+          "title": "尊界召回对业绩影响几何？江淮汽车回应",
+          "origin": "证券时报",
+          "time": 1797654120
+        },
+        {
+          "link": "https://www.yicai.com/news/103497920.html",
+          "title": "尊界V800事件调查细节披露",
+          "origin": "第一财经",
+          "time": 1797653147
+        },
+        {
+          "link": "https://www.yicai.com/news/103497902.html",
+          "title": "超2万辆尊界汽车被召回",
+          "origin": "第一财经",
+          "time": 1797645947
+        },
+        {
+          "link": "https://www.yicai.com/news/103497900.html",
+          "title": "三部门联合调查组发布尊界V800事件调查结果",
+          "origin": "第一财经",
+          "time": 1797642347
+        },
+        {
+          "link": "https://www.163.com/dy/article/LEGKUPGT0534A4SC.html?f=post1603_tab_news",
+          "title": "尊界汽车发布召回补偿方案",
+          "origin": "网易号",
+          "time": 1797645743
+        },
+        {
+          "link": "https://www.163.com/dy/article/LEGJ0OQS0511B8LM.html?f=post1603_tab_news",
+          "title": "检验全过程留痕：央视披露尊界V800调查细节，启用一南一北两大检验机构",
+          "origin": "网易号",
+          "time": 1797643710
+        },
+        {
+          "link": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerwev8832829.shtml",
+          "title": "江淮汽车：经公司初步评估，召回车辆对公司当期经营业绩不产生重大影响",
+          "origin": "新浪新闻",
+          "time": 1797653844
+        },
+        {
+          "link": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvq5500094.shtml",
+          "title": "江淮汽车回应尊界V800踏板支架断裂调查结果：立即启动召回工作",
+          "origin": "新浪新闻",
+          "time": 1797645610
+        },
+        {
+          "link": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkermpw0370179.shtml",
+          "title": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
+          "origin": "新浪新闻",
+          "time": 1797643571
+        },
+        {
+          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermpr0967462.shtml",
+          "title": "江淮汽车将召回尊界V800等车型",
+          "origin": "新浪新闻",
+          "time": 1797645732
+        },
+        {
+          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermqu8922803.shtml",
+          "title": "尊界V800事件调查结果公布 结构强度设计问题导致断裂",
+          "origin": "新浪新闻",
+          "time": 1797643289
+        },
+        {
+          "link": "https://finance.sina.com.cn/china/2026-12-19/doc-inkermps5600961.shtml",
+          "title": "三部门联合调查组发布尊界V800事件调查结果",
+          "origin": "新浪新闻",
+          "time": 1797642461
+        },
+        {
+          "link": "https://finance.sina.com.cn/jjxw/2026-12-19/doc-inkerrwx8911219.shtml",
+          "title": "江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响",
+          "origin": "新浪新闻",
+          "time": 1797650788
+        },
+        {
+          "link": "https://wallstreetcn.com/articles/3788488",
+          "title": "江淮汽车道歉，召回25321辆尊界汽车，车主补偿方案公布",
+          "origin": "华尔街见闻",
+          "time": 1797646840
         }
       ],
       "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题的调查情况。结果显示，断裂发生于销轴孔处，主要原因是尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。"
+    },
+    {
+      "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+      "tags": [
+        "食品安全",
+        "约谈",
+        "哈尔滨",
+        "生猪屠宰",
+        "追责问责"
+      ],
+      "links": [
+        {
+          "link": "https://news.cctv.com/2026/12/19/ARTIeTHQLxBxoXEXXnjRRcl1261219.shtml",
+          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+          "origin": "CCTV",
+          "time": 1797652551
+        },
+        {
+          "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1233211&sid=21",
+          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+          "origin": "上观",
+          "time": 1797652767
+        },
+        {
+          "link": "http://www.chinanews.com//cj/2026/12-19/10751536.shtml",
+          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+          "origin": "中新网",
+          "time": 1797653760
+        },
+        {
+          "link": "http://www.chinanews.com//gn/2026/12-19/10751518.shtml",
+          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+          "origin": "中新网",
+          "time": 1797651480
+        },
+        {
+          "link": "https://news.ifeng.com/c/8yymaT8EqTw",
+          "title": "国务院食安办等四部门约谈哈尔滨市政府主要负责人",
+          "origin": "凤凰网",
+          "time": 1797651360
+        },
+        {
+          "link": "https://www.bjnews.com.cn/detail-1797643804129779.html",
+          "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+          "origin": "新京报",
+          "time": 1797651746
+        }
+      ],
+      "summary": "据国务院食安办消息，12月19日，针对哈尔滨市濒死病猪非法屠宰销售事件，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。约谈要求哈尔滨市严格落实“四个最严”要求，切实扛起属地责任，深挖彻查事件来龙去脉，及时回应社会关切，严惩重处违法犯罪行为，依法依规依纪对所有涉及人员严肃追责问责，并举一反三，深挖问题根源，堵塞监管漏洞，切实保障肉品质量安全。国务院食安办将会同相关部门对哈尔滨市整改落实情况全程跟踪督办。"
+    },
+    {
+      "title": "三部门通报尊界V800刹车踏板支架断裂调查结果 江淮汽车启动召回",
+      "tags": [
+        "尊界V800",
+        "刹车踏板支架断裂",
+        "江淮汽车",
+        "召回",
+        "联合调查"
+      ],
+      "links": [
+        {
+          "link": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkermpr0962325.shtml",
+          "title": "尊界V800踏板支架断裂调查结果发布：支架结构强度设计存在问题，江淮汽车已制定召回方案",
+          "origin": "新浪新闻",
+          "time": 1797643000
+        },
+        {
+          "link": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrww2148270.shtml",
+          "title": "投资者4问尊界V800踏板支架断裂调查进展，公司均未回应",
+          "origin": "新浪新闻",
+          "time": 1797646684
+        },
+        {
+          "link": "https://news.mydrivers.com/1/1174/1174560.htm",
+          "title": "刹车踏板设计缺陷 江淮启动召回尊界S800、V800、V680",
+          "origin": "快科技",
+          "time": 1797643740
+        },
+        {
+          "link": "https://news.ifeng.com/c/8yybWRhtm4O",
+          "title": "三部门通报尊界刹车踏板支架断裂调查结果",
+          "origin": "凤凰网",
+          "time": 1797641940
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yycHrdxWJb",
+          "title": "三部门通报尊界刹车踏板支架断裂",
+          "origin": "凤凰科技",
+          "time": 1797641956
+        }
+      ],
+      "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组12月19日通报尊界V800汽车制动踏板总成支架断裂问题调查情况。调查显示，断裂发生于销轴孔处，主要原因是尊界V800制动踏板总成基于同平台其他车型方案修改，江淮汽车未充分评估结构变化对支架承载能力的影响，支架结构强度设计存在问题，未发现制造工艺、装配质量等其他因素。江淮汽车已对相关支架进行设计改进和试验验证，并制定尊界V800等车型召回方案，将履行召回法定义务。事件源于10月8日网络测评视频称3台尊界V800在100km/h至0紧急制动测试中刹车踏板支架均断裂，三部门随后成立联合调查组。下一步有关部门将继续加强汽车产品质量安全监管。"
+    },
+    {
+      "title": "法国文化部宣布推动非法所获文物归还法律实施",
+      "tags": [
+        "法国",
+        "文物归还",
+        "文化部",
+        "国际新闻"
+      ],
+      "links": [
+        {
+          "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1233172&sid=21",
+          "title": "法国文化部：将推动非法所获文物归还相关法律实施",
+          "origin": "上观",
+          "time": 1797642163
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/19/ARTInZYZZSBGRP952X3K9gIj261219.shtml",
+          "title": "法国文化部：将推动非法所获文物归还相关法律实施",
+          "origin": "CCTV",
+          "time": 1797641927
+        },
+        {
+          "link": "https://news.cctv.com/2026/12/19/ARTIzdEbuUekHOeAW1jLjEwr261219.shtml",
+          "title": "法国文化部：将推动非法所获文物归还相关法律实施",
+          "origin": "CCTV",
+          "time": 1797645667
+        }
+      ],
+      "summary": "法国文化部18日发布公告称，文化部长卡特琳·佩加尔宣布一项行动计划，以推动今年5月颁布的简化非法所获文物归还程序的法律有效实施。公告指出，随着实施法令于本月5日公布，法国已具备归还公共收藏文化财产的完整法律框架。行动计划旨在严谨高效处理外国文物归还请求，加强与追索国合作及文物来源研究，包括责成相关公共机构开展馆藏来源研究国际合作、支持博物馆接收外国研究人员驻留，并启动由法国国家艺术史研究院负责的新国际合作研究项目，第一阶段（2027年至2028年）由法国和非洲研究人员合作开展。法国还将于2027年1月中旬前组建首批双边科学委员会，审查贝宁、科特迪瓦和几内亚提出的归还请求。新法允许政府通过行政程序将符合条件的文物移出“公共领域”，适用于1815年11月20日至1972年4月23日期间法国以非法方式获取的外国文物，外国须通过外交渠道正式致函提出请求。"
+    },
+    {
+      "title": "本周我国多领域硬核成果上新：首艘、首次、首台",
+      "tags": [
+        "深海钻探",
+        "超导探测",
+        "商业航天",
+        "绿色航运",
+        "水电能源"
+      ],
+      "links": [
+        {
+          "link": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1233171&sid=21",
+          "title": "首艘、首次、首台，本周多领域硬核成果上新",
+          "origin": "上观",
+          "time": 1797641257
+        },
+        {
+          "link": "http://www.chinanews.com//cj/2026/12-19/10751445.shtml",
+          "title": "首艘、首次、首台，本周多领域硬核成果上新",
+          "origin": "中新网",
+          "time": 1797634500
+        },
+        {
+          "link": "https://www.huanqiu.com/article/4UUFxkgbQpo",
+          "title": "首艘、首次、首台，本周多领域硬核成果上新",
+          "origin": "环球网",
+          "time": 1797636261
+        }
+      ],
+      "summary": "本周，我国在深海钻探、超导单光子探测、商业航天、绿色航运及水电能源等领域取得多项突破。湖南科技大学牵头研制的世界首套全海深海底取芯钻机系统“海牛Ⅲ号”完成海试，将深海地质钻探最大作业水深推进至7742.5米，成为世界首台可在超7000米水深开展重载工程施工的海底遥控作业工程机械装备。中国科学院上海微系统与信息技术研究所等团队研制出百像素级超导纳米线单光子探测器并行阵列，实现每秒117亿次光子探测计数率，较国际此前代表性成果提升近一个数量级。力箭一号遥十六运载火箭在山东日照附近海域成功发射，完成该火箭首次低倾角海上发射，15天内实现两次海上发射。我国建造的全球首艘风帆助力甲醇双燃料32.5万吨矿砂船交付，装配5台旋筒风帆，同航速下日油耗可节省5吨。大渡河双江口水电站实现全容量投产，总装机200万千瓦，拥有世界第一高坝，年均发电量约77亿度。"
+    },
+    {
+      "title": "江淮汽车就尊界V800制动踏板问题致歉并启动召回",
+      "tags": [
+        "江淮汽车",
+        "召回",
+        "尊界V800",
+        "质量安全"
+      ],
+      "links": [
+        {
+          "link": "https://www.bjnews.com.cn/detail-1797643759129778.html",
+          "title": "江淮汽车：诚恳接受调查结论，立即启动召回工作",
+          "origin": "新京报",
+          "time": 1797644103
+        },
+        {
+          "link": "https://finance.sina.com.cn/roll/2026-12-19/doc-inkermpw0374248.shtml",
+          "title": "江淮汽车：诚恳接受调查结论，立即启动召回工作",
+          "origin": "新浪新闻",
+          "time": 1797645652
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8yye3Cu6dL9",
+          "title": "江淮汽车：诚恳接受调查结论 立即启动召回工作",
+          "origin": "凤凰科技",
+          "time": 1797644108
+        }
+      ],
+      "summary": "12月19日，江淮汽车就尊界V800汽车制动踏板总成支架断裂问题发布声明。声明称，联合调查组通报已发布，公司诚恳接受调查结论，认真抓好整改落实，并立即启动召回工作。江淮汽车表示，将以更严格要求持续为用户提供更加安全优质的产品和服务，并对给广大用户和社会各界带来的困扰深表歉意，同时对大家的关注和监督表示感谢。"
     }
   ]
 }
