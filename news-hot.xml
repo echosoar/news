@@ -5,14 +5,44 @@
     <link>https://github.com/echosoar/news</link>
     <description>Hot news items with at least 3 source links</description>
     <item>
+      <title>塞尔维亚前总理武切维奇被捕</title>
+      <link>https://www.news.cn/world/20261221/7b82090df76b47cdb8d88dc3cb745325/c.html</link>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>我国成功发射卫星互联网低轨32组卫星</title>
       <link>http://www.chinanews.com//gn/2026/12-21/10752241.shtml</link>
       <pubDate>Mon, 21 Dec 2026 02:26:00 +0000</pubDate>
     </item>
     <item>
+      <title>海军辽宁舰编队完成远海实战化训练</title>
+      <link>https://news.ifeng.com/c/8z2M5mAJYAi</link>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>微软CEO呼吁让防御者低成本用上先进AI</title>
       <link>https://tech.ifeng.com/c/8z1heqrLAr1</link>
       <pubDate>Sun, 20 Dec 2026 22:22:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic研究封锁引发科技界集体反对，英伟达、马斯克与Sacks加入声讨</title>
+      <link>https://news.futunn.com/post/1007887495/anthropic-s-research-restrictions-spark-collective-backlash-in-the-tech</link>
+      <pubDate>Mon, 21 Dec 2026 00:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>世行上调2026年中国经济增速预期</title>
+      <link>https://www.news.cn/fortune/20261221/ff7d8a620a1543a2b8d8e52078f8de35/c.html</link>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题</title>
+      <link>https://www.news.cn/world/20261221/0b2422584ac04a62a107d17fc08ee765/c.html</link>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>华为Pura X Max办公续航解析</title>
+      <link>https://news.mydrivers.com/1/1174/1174895.htm</link>
+      <pubDate>Mon, 21 Dec 2026 07:32:00 +0000</pubDate>
     </item>
     <item>
       <title>菲总统马科斯提名参议员索托担任副总统</title>
@@ -35,9 +65,14 @@
       <pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题</title>
-      <link>https://www.news.cn/world/20261221/0b2422584ac04a62a107d17fc08ee765/c.html</link>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+      <title>自然资源部：甘肃会宁地震次生地质灾害排查完成</title>
+      <link>https://news.cctv.com/2026/12/21/ARTIxbX7Yjb2duVf57jD3fwc261221.shtml</link>
+      <pubDate>Mon, 21 Dec 2026 09:14:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>中国大模型调用量连续34周霸榜，DeepSeek新模型上线首周登顶</title>
+      <link>https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewkky3109492.shtml</link>
+      <pubDate>Mon, 21 Dec 2026 05:47:59 +0000</pubDate>
     </item>
     <item>
       <title>以防长：若哈马斯3个月内未解除武装 以将采取行动</title>
@@ -50,6 +85,41 @@
       <pubDate>Mon, 21 Dec 2026 00:26:00 +0000</pubDate>
     </item>
     <item>
+      <title>Anthropic和OpenAI即将取代英伟达 成为AI投资风向标</title>
+      <link>https://www.cnbeta.com.tw/articles/tech/1591712.htm</link>
+      <pubDate>Sun, 20 Dec 2026 21:14:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>欧洲被曝对美国隐瞒涉乌克兰作战计划情报</title>
+      <link>https://news.ifeng.com/c/8z2JNaexZHN</link>
+      <pubDate>Mon, 21 Dec 2026 06:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>马来西亚总理宣布内阁改组，扎希德辞去副总理职务</title>
+      <link>https://www.tmtpost.com/nictation/8248184.html</link>
+      <pubDate>Mon, 21 Dec 2026 09:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>屈臣氏被指让员工自掏腰包救业绩</title>
+      <link>https://www.huxiu.com/article/4915241.html</link>
+      <pubDate>Mon, 21 Dec 2026 03:56:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>换届在即  美国会共和党人批量批准人事提名</title>
+      <link>https://www.news.cn/world/20261221/2e92cb82524540d981d53469c57afd7f/c.html</link>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>紫东太初发布并开源 ZDTaichu5.1-4B</title>
+      <link>https://www.yicai.com/news/103499149.html</link>
+      <pubDate>Mon, 21 Dec 2026 04:05:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>加拿大存款保险公司CEO就网络攻击相关帖子致歉</title>
+      <link>https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkewkkt7648754.shtml</link>
+      <pubDate>Mon, 21 Dec 2026 03:57:41 +0000</pubDate>
+    </item>
+    <item>
       <title>2026 年度字词在京揭晓：国内字为智、国内词为词元（Token）</title>
       <link>https://m.ithome.com/html/1044925.htm</link>
       <pubDate>Mon, 21 Dec 2026 03:01:18 +0000</pubDate>
@@ -58,11 +128,6 @@
       <title>伊朗政府机构将暂停办公一天以节约能源</title>
       <link>https://www.huanqiu.com/article/4UVrqtvrUdv</link>
       <pubDate>Sun, 20 Dec 2026 21:59:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>世行上调2026年中国经济增速预期</title>
-      <link>https://www.news.cn/fortune/20261221/ff7d8a620a1543a2b8d8e52078f8de35/c.html</link>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
       <title>台积电试水3D堆叠存储代工：布局3D DRAM与3D SRAM</title>
@@ -78,6 +143,21 @@
       <title>南水北调东线北延应急供水工程启动年度调水</title>
       <link>https://politics.gmw.cn/2026-12/21/content_39162701.htm</link>
       <pubDate>Mon, 21 Dec 2026 00:55:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>我国自主设计建造重型燃气轮机联合循环浮式发电船今天启航</title>
+      <link>https://news.cctv.com/2026/12/21/ARTI4UzAZjKOgwWznn7vVzOi261221.shtml</link>
+      <pubDate>Mon, 21 Dec 2026 09:33:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>华为Mate X8综合体验与选购解析</title>
+      <link>https://news.mydrivers.com/1/1174/1174946.htm</link>
+      <pubDate>Mon, 21 Dec 2026 08:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>外交部谈日本决定大幅提升防卫费：国际社会应高度警惕</title>
+      <link>https://www.news.cn/world/20261221/6fc27aa27679432a8696a7d8329a50c8/c.html</link>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 +0000</pubDate>
     </item>
     <item>
       <title>新质生产力等重点领域投资较快增长</title>
