@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:25:29Z",
+  "generated_at": "2026-12-22T14:46:57Z",
   "summary": [
     {
       "title": "我国快递年业务量首次突破2000亿件 创历史新高",
@@ -1249,6 +1249,37 @@
         }
       ],
       "summary": "就美国国会审议通过《2026年出口管制现代化法案》，中国商务部新闻发言人12月22日答记者问时表示，美方泛化“国家安全”，将商业芯片、通用算力、人工智能正常研发等贴上“国家安全”标签，通过“长臂管辖”、制裁胁迫等手段强迫他国对齐单边管制措施，严重破坏国际经贸秩序、损害他国主权。发言人指出，美法案违背市场规律，强行切割高度依赖全球合作的芯片制造和人工智能产供链，导致产能错配、企业成本抬升、研发协同中断，既损害美企商业利益，也扰乱全球半导体及人工智能产业稳定运行，损人害己。发言人还表示，美方对科技产业合作设限立卡，阻碍科技普惠发展与良性竞争，不得人心。中方强烈敦促美方倾听各方合理诉求，遵守国际经贸规则和市场规律，立即停止错误做法；如美方一意孤行，中方必将坚决采取措施予以反制，维护国家主权、安全、发展利益及全球产供链安全韧性。"
+    },
+    {
+      "title": "Anthropic发布Claude 5.6系列，自称追平GPT-6.3 Astra且成本仅三分之一",
+      "tags": [
+        "Anthropic",
+        "Claude 5.6",
+        "GPT-6.3 Astra",
+        "基准测试",
+        "API定价"
+      ],
+      "links": [
+        {
+          "link": "https://tech.ifeng.com/c/8z3LQYFcI6C",
+          "title": "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra，成本仅三分之一",
+          "origin": "凤凰科技",
+          "time": 1797892020
+        },
+        {
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591936.htm",
+          "title": "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一",
+          "origin": "cnBeta",
+          "time": 1797894540
+        },
+        {
+          "link": "https://tech.ifeng.com/c/8z3j9TnIAOV",
+          "title": "凌晨，Claude新模型发布，锤爆GPT-6.3 Astra",
+          "origin": "凤凰科技",
+          "time": 1797903937
+        }
+      ],
+      "summary": "Anthropic发布新一代大模型Claude Opus 5.6和Sonnet 5.6，重点提升编程、视觉理解和空间感知能力，并推出Claude 3D Builds功能，支持通过自然语言创建和修改3D模型。两款新模型API每Token定价与上一代持平，Sonnet 5.6成为免费方案默认模型，符合条件付费用户可在限期内享受最高两倍使用额度。Anthropic称，在FrontierCode 2.0 Main基准测试中，Opus 5.6得分57.6%，Sonnet 5.6得分52.1%，均超过GPT-6.3 Astra的44.1%；在Artificial Analysis Intelligence Index v5.1评测中，Opus 5.6在High推理强度下获61分，与GPT-6.3 Astra最高分持平，单任务成本约为后者三分之一；Max推理强度下得分升至65分。安全方面，两款模型针对高风险领域设置防护措施，Opus 5.6限制参与部分大语言模型预训练研究，公司承认初期防护策略可能误拦截正常请求。"
     }
   ]
 }
