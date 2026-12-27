@@ -1,34 +1,10 @@
 {
   "tag": "ChatGPT",
-  "generated_at": "2026-12-15T05:41:28Z",
+  "generated_at": "2026-12-27T11:45:52Z",
   "page": 1,
   "page_count": 1,
-  "count": 6,
+  "count": 7,
   "stats": [
-    {
-      "date": "2026-05-30",
-      "count": 0
-    },
-    {
-      "date": "2026-06-01",
-      "count": 0
-    },
-    {
-      "date": "2026-06-03",
-      "count": 0
-    },
-    {
-      "date": "2026-06-05",
-      "count": 0
-    },
-    {
-      "date": "2026-06-07",
-      "count": 1
-    },
-    {
-      "date": "2026-06-09",
-      "count": 0
-    },
     {
       "date": "2026-06-11",
       "count": 0
@@ -404,9 +380,45 @@
     {
       "date": "2026-12-14",
       "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0
     }
   ],
   "summary": [
+    {
+      "title": "OpenAI为Dots推出Apple Watch应用并扩展iPhone原生应用集成",
+      "tags": [
+        "OpenAI",
+        "Dots",
+        "Apple Watch",
+        "ChatGPT",
+        "苹果生态"
+      ],
+      "summary": "OpenAI宣布对常驻式AI智能体Dots进行多项更新，重点改善苹果生态用户体验。首先推出Apple Watch版ChatGPT应用，用户可在手腕上查看dot消息、发送新消息及进行语音对话。其次，iPhone上的ChatGPT和Dots新增支持四款苹果原生应用：提醒事项（添加购物清单项目或创建提醒）、家庭（控制兼容Apple Home的智能家居设备）、通讯录（更新联系人信息或根据邮件创建新联系人）、闹钟（用自然语言设置一个或多个闹钟），这些集成同样适用于ChatGPT。此外，Mac用户可将dot添加到macOS菜单栏以便随时访问。Dots于今年9月推出，本月早些时候向全球ChatGPT Plus订阅用户开放，入门价格从每月200美元降至20美元。此前Dots已可通过Apple CarPlay和iMessage访问。",
+      "date": "2026-12-18"
+    },
     {
       "title": "OpenAI调整ChatGPT语音体系 逐步淘汰标准语音模式",
       "tags": [
