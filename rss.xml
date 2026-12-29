@@ -4,5 +4,30 @@
     <title>News 2026-12-29</title>
     <link>https://github.com/echosoar/news</link>
     <description>Daily news summary for 2026-12-29</description>
+    <lastBuildDate>Tue, 29 Dec 2026 01:01:26 +0000</lastBuildDate>
+    <item>
+      <title>苹果AirPods Pro 3被曝固件更新Bug：反复下载无效固件，iPhone存储空间被大量占用</title>
+      <link>https://m.ithome.com/html/1048830.htm</link>
+      <pubDate>Tue, 29 Dec 2026 00:09:21 +0000</pubDate>
+      <description>据MacRumors和快科技报道，苹果AirPods Pro 3存在固件更新Bug，可能导致iPhone存储空间被大量占用。问题源于苹果服务器上的固件版本信息异常：AirPods连接iPhone后，系统误判有可用新固件并下载解压，但耳机发现其实际已是9B47版本而拒绝安装；下次检查更新时流程重演，每份无效固件副本约18MB，堆积速度超过iOS清理速度。开发者称AirPods连接时系统会暂停清理，且大量清理操作失败。部分用户反映系统数据占用飙升至120GB至137GB，有实测显示11分钟占用3.44GB、1小时占用2.79GB。MacRumors在iOS 27.4测试版中复现该问题，恢复出厂设置后重新连接耳机仍会再次出现。目前苹果尚未公布正式修复方案，用户可暂时忽略此设备配对以阻止文件继续增加。</description>
+    </item>
+    <item>
+      <title>联合国秘书长谴责美国对古巴发动军事打击</title>
+      <link>https://news.cctv.com/2026/12/29/ARTIzMRoRUxOlt8khc0T0odj261229.shtml</link>
+      <pubDate>Mon, 28 Dec 2026 22:48:43 +0000</pubDate>
+      <description>当地时间12月28日，联合国秘书长古特雷斯在纽约联合国总部谴责美国当天早些时候对古巴发动军事打击，指出该袭击违反国际法，并呼吁各方避免局势进一步升级。古特雷斯强调《联合国宪章》禁止对任何国家领土完整或政治独立进行武力威胁或使用武力，呼吁各方保持最大限度克制、避免进一步军事行动并立即缓解紧张局势，敦促美古通过对话与和平方式解决分歧。中方亦强烈谴责美方行动，敦促其立即停止对古军事行动和封锁制裁，联合国安理会应中俄要求将召开涉古巴问题紧急会议。</description>
+    </item>
+    <item>
+      <title>别点，这种类型的年度报告可能有风险</title>
+      <link>https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1238620&amp;sid=21</link>
+      <pubDate>Tue, 29 Dec 2026 01:01:26 +0000</pubDate>
+      <description>新闻以“别点，这种类型的年度报告，可能有风险”为题发出提醒，提示公众对特定类型的年度报告保持警惕，避免点击可能带来风险的年度报告链接。报道来源为上观新闻，并经凤凰网转载，但正文未具体说明风险类型及涉及对象。</description>
+    </item>
+    <item>
+      <title>十五五期间我国汽车行业将制修订超1000项标准</title>
+      <link>https://news.cctv.com/2026/12/29/ARTIUTNFUfSOIUND73yhKBL9261229.shtml</link>
+      <pubDate>Mon, 28 Dec 2026 23:35:37 +0000</pubDate>
+      <description>记者12月28日从工业和信息化部获悉，全国汽车标准化技术委员会近日发布《汽车行业“十五五”技术标准体系建设方案》，提出未来五年汽车标准化具体目标。到2030年，我国将建成结构科学、覆盖全面、重点突出、国际先进、适配产业高质量发展的现代化汽车标准体系。“十五五”期间计划制修订标准项目超1000项，其中强制性国家标准不少于100项，有序推进涉及安全的推荐性标准转化为强制性标准、行业标准转化为国家标准，国际标准转化率提升至90%以上，并构建涵盖通用基础、产品与应用、管理、技术与服务四大板块的标准体系框架。专家表示，方案实施将进一步优化汽车标准供给结构、提升标准质量水平，以高标准守牢安全底线、规范市场竞争，以标准升级促进技术创新、支撑提高国际话语权，为培育新质生产力、推进新型工业化、加快汽车强国建设提供坚实标准支撑。</description>
+    </item>
   </channel>
 </rss>
